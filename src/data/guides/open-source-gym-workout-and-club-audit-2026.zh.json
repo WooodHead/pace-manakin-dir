@@ -1,0 +1,310 @@
+{
+  "slug": "open-source-gym-workout-and-club-audit-2026",
+  "title": "2026 开源健身、训练记录与俱乐部系统许可证核查",
+  "subtitle": "核查 14 个活跃且 SPDX 许可证清晰的 GitHub 仓库（合计 55,426 星标），并列明 4 个预览缺失未入库项及 4 个因许可不明确而排除的项目。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "PaceManakin 收录公开可见的软件报价与开源许可证，仅供健身房及工作室预算参考。本文不构成医疗建议、临床康复指导、补剂或药物剂量指导、伤害责任认证或 PCI-DSS 合规签发意见。具体交易手续费与多店报价请直接向各供应商确认。",
+  "sections": [
+    {
+      "heading": "核查范围、筛选标准与 2026 年统计概况",
+      "paragraphs": [
+        "开源健身房管理、预约排课、训练记录和俱乐部会员系统，能让具备技术能力的场馆团队省去按月缴纳的 SaaS 许可费。但前提有两个：代码许可证确实允许你的实际用法，且原仓库仍在持续更新。网上不少推荐榜单会把宽松的 MIT 项目、要求公开网络修改源码的 AGPL-3.0 项目、长期停更项目，甚至许可证标注为 NOASSERTION 的项目混在一起。",
+        "截至 2026 年 12 月 25 日，PaceManakin 在构建 158 款已核验目录（健身房会员管理 31 款、精品工作室 28 款、武馆 27 款、私教辅导 38 款、出入控制与计费 34 款；含 19 家商业报价、3 家免费增值、14 个开源项目、122 家询价制，对应 36 个测算方案）时，逐一核查了 22 个 GitHub 开源仓库。想进入主目录并标注为 0 美元，必须同时满足三项条件：项目仍活跃且未归档、拥有清晰标准的 SPDX 许可证标识、具备 1:1 核验的本地图标与首页预览图。最终共有 14 个仓库通过全部审核，合计 55,426 星标、0 归档。另有 4 个许可证清晰的项目（9,955 星标）仅因缺少图标或预览图未纳入主目录；还有 4 个项目（9,618 星标）因许可证不明确（NOASSERTION）被直接排除。"
+      ],
+      "bullets": [
+        "14 个活跃且 SPDX 清晰入库项目：合计 55,426 星标，0 归档，最近推送日期均在 2026-12-10 至 2026-12-25 之间，以 0 美元收录。",
+        "4 个预览缺失未入库项目：合计 9,955 星标，均持清晰标准 SPDX 许可证（AGPL-3.0、GPL-3.0、MIT），仅因缺少图标或首页预览截图而未放进可视化目录。",
+        "4 个许可不明确排除项目：合计 9,618 星标，GitHub 均显示 NOASSERTION，严格置于清晰 SPDX 目录之外。",
+        "说明：本核查属于预算与信息参考，不构成法律意见，也不等同于信息安全认证。"
+      ]
+    },
+    {
+      "heading": "完整清单：14 个活跃且 SPDX 清晰的入库开源项目",
+      "paragraphs": [
+        "下表完整列出进入 PaceManakin 2026 年主目录的 14 个开源仓库，按星标总数从高到低排列。所有星标数、SPDX 许可证标识、最近推送日期（pushedAt）和归档状态均对应 2026 年 12 月 25 日核验结果，合计 55,426 星标，0 个已归档。",
+        "星标分布非常集中：DuarteSantos8/openGym 单个仓库就拥有 27,665 星标，几乎占 14 个入库项目总数的一半（49.9%）。其后依次为 Snouzy/workout-cool（8,759 星标）、alextselegidis/easyappointments（4,566 星标）、the-momentum/open-wearables（2,930 星标）与 InlitX/GymMane（2,651 星标）。所有 14 个项目都在 2026 年 12 月 10 日至 25 日这 15 天内有过代码推送，其中 6 个项目（endurain、dreeve、OpenStrap/edge、fud-ai、admidio、lyftr）就在 12 月 25 日当天更新。"
+      ],
+      "table": {
+        "headers": [
+          "项目名称",
+          "GitHub 仓库",
+          "SPDX 许可证",
+          "星标数",
+          "最近推送（pushedAt）",
+          "是否归档",
+          "目录标识"
+        ],
+        "rows": [
+          ["openGym", "DuarteSantos8/openGym", "AGPL-3.0", "27,665", "2026-12-24", "否", "opengym-oss"],
+          ["Workout.cool", "Snouzy/workout-cool", "MIT", "8,759", "2026-12-10", "否", "workout-cool"],
+          ["Easy!Appointments", "alextselegidis/easyappointments", "GPL-3.0", "4,566", "2026-12-21", "否", "easyappointments"],
+          ["Open Wearables", "the-momentum/open-wearables", "MIT", "2,930", "2026-12-24", "否", "open-wearables"],
+          ["GymMane", "InlitX/GymMane", "GPL-3.0", "2,651", "2026-12-20", "否", "gymmane-oss"],
+          ["Endurain", "endurain-project/endurain", "AGPL-3.0", "2,478", "2026-12-25", "否", "endurain-oss"],
+          ["Dreeve", "dreeveapp/dreeve", "AGPL-3.0", "2,264", "2026-12-25", "否", "dreeve-oss"],
+          ["OpenStrap Edge", "OpenStrap/edge", "AGPL-3.0", "1,219", "2026-12-25", "否", "openstrap-oss"],
+          ["ironm", "thetahealth/ironm", "Apache-2.0", "657", "2026-12-18", "否", "ironm-oss"],
+          ["fud-ai", "apoorvdarshan/fud-ai", "MIT", "616", "2026-12-25", "否", "fud-ai-oss"],
+          ["Gymie", "lubusIN/gymie", "MIT", "526", "2026-12-22", "否", "gymie-oss"],
+          ["Admidio", "Admidio/admidio", "GPL-2.0", "492", "2026-12-25", "否", "admidio-oss"],
+          ["Lyftr", "Cawlumm/lyftr", "AGPL-3.0", "388", "2026-12-25", "否", "lyftr-oss"],
+          ["GymCoach", "gymcoach-app/gymcoach", "MIT", "215", "2026-12-10", "否", "gymcoach-oss"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 许可证分布与星标占比",
+      "paragraphs": [
+        "单看这 14 个入库项目，虽然 MIT 与 AGPL-3.0 的仓库数量打成平手（各 5 个），但星标热度高度偏向强互惠型许可证。5 个 AGPL-3.0 仓库合计 34,014 星标，占总星标的 61.4%；3 个 GPL 系列仓库（2 个 GPL-3.0、1 个 GPL-2.0）合计 7,709 星标，占 13.9%。两类互惠型许可证合在一起占了 41,723 星标，即整池星标的 75.3%。",
+        "宽松型许可证共有 6 个仓库（占项目数量的 42.9%），合计 13,703 星标（占总星标的 24.7%）：其中 5 个 MIT 项目占 13,046 星标（23.5%），由 Workout.cool 与 Open Wearables 领跑；1 个 Apache-2.0 项目（thetahealth/ironm）占 657 星标（1.2%）。打算做私有化改造或对外商业托管的团队，在挑底子前务必先核对许可证类型。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可证",
+          "仓库数量",
+          "合计星标",
+          "占 55,426 星标比例",
+          "涵盖仓库"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "5",
+            "34,014",
+            "61.4%",
+            "openGym、endurain、dreeve、OpenStrap/edge、lyftr"
+          ],
+          [
+            "MIT",
+            "5",
+            "13,046",
+            "23.5%",
+            "workout-cool、open-wearables、fud-ai、gymie、gymcoach"
+          ],
+          [
+            "GPL-3.0",
+            "2",
+            "7,217",
+            "13.0%",
+            "easyappointments、GymMane"
+          ],
+          [
+            "Apache-2.0",
+            "1",
+            "657",
+            "1.2%",
+            "ironm"
+          ],
+          [
+            "GPL-2.0",
+            "1",
+            "492",
+            "0.9%",
+            "admidio"
+          ],
+          [
+            "入库合计",
+            "14",
+            "55,426",
+            "100.0%",
+            "0 归档；均于 2026-12-10 至 2026-12-25 推送"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4 个预览缺失未入库的清晰 SPDX 项目",
+      "paragraphs": [
+        "为了避免读者把展示缺项误当成许可风险，我们把这 4 个项目单独列成审计表。它们都具备清晰标准的 SPDX 许可证，且都在 2026 年 12 月 15 日至 24 日之间活跃推送，合计 9,955 星标——其中 wger-project/wger（7,458 星标，AGPL-3.0）与 alfio-event/alf.io（1,640 星标，GPL-3.0）尤其受关注。它们未出现在 PaceManakin 的 158 款可视化目录里，唯一原因是核验期间没能抓取到合格的图标或首页预览截图。",
+        "如果你的技术团队正在独立选型自建健身或票务预约工具，这 4 个项目的 SPDX 许可状态在本次核查中均清晰合规，可以与 14 个入库项目一并评估，但它们没有计入 55,426 星标的入库汇总。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "SPDX 许可证",
+          "星标数",
+          "最近推送（pushedAt）",
+          "主目录状态",
+          "未入库原因"
+        ],
+        "rows": [
+          [
+            "wger-project/wger",
+            "AGPL-3.0",
+            "7,458",
+            "2026-12-22",
+            "跳过（未入可视化目录）",
+            "缺少图标或首页预览截图"
+          ],
+          [
+            "alfio-event/alf.io",
+            "GPL-3.0",
+            "1,640",
+            "2026-12-15",
+            "跳过（未入可视化目录）",
+            "缺少图标或首页预览截图"
+          ],
+          [
+            "brandonp2412/Flex",
+            "MIT",
+            "466",
+            "2026-12-24",
+            "跳过（未入可视化目录）",
+            "缺少图标或首页预览截图"
+          ],
+          [
+            "parthbuilds-community/FitMart",
+            "MIT",
+            "391",
+            "2026-12-22",
+            "跳过（未入可视化目录）",
+            "缺少图标或首页预览截图"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4 个因许可不明确（NOASSERTION）被排除的开源项目",
+      "paragraphs": [
+        "与预览缺失完全不同，下面这 4 个合计 9,618 星标的仓库因许可证标识被 GitHub 判为 NOASSERTION，被直接排除在 PaceManakin 的清晰 SPDX 目录之外。出现 NOASSERTION，通常是因为作者改写了标准许可模板、把多种声明混在同一份文件里、附带了自定义非商用限制，或缺少可自动识别的标准许可文件。",
+        "被排除不代表这些代码一定不能用：CodeWithCJ/SparkyFitness（7,589 星标，2026-12-25 推送）与 jovandeginste/workout-tracker（1,265 星标，2026-12-24 推送）目前仍保持活跃，这 4 个项目也均未归档。同时可以看到，itskovacs/wingfit（540 星标）上次推送停留在 2025 年 8 月 11 日，距本次核查已超过 16 个月；mayerbalintdev/GYM-One（224 星标）上次推送为 2026 年 6 月 15 日。任何团队打算商用这类 NOASSERTION 仓库前，都应逐字核阅其根目录许可文件或咨询专业律师。"
+      ],
+      "table": {
+        "headers": [
+          "GitHub 仓库",
+          "报告许可证",
+          "星标数",
+          "最近推送（pushedAt）",
+          "是否归档",
+          "排除原因"
+        ],
+        "rows": [
+          [
+            "CodeWithCJ/SparkyFitness",
+            "NOASSERTION",
+            "7,589",
+            "2026-12-25",
+            "否",
+            "SPDX 许可证标识不明确或缺失"
+          ],
+          [
+            "jovandeginste/workout-tracker",
+            "NOASSERTION",
+            "1,265",
+            "2026-12-24",
+            "否",
+            "SPDX 许可证标识不明确或缺失"
+          ],
+          [
+            "itskovacs/wingfit",
+            "NOASSERTION",
+            "540",
+            "2025-08-11",
+            "否",
+            "SPDX 许可证标识不明确或缺失（且推送时间最早）"
+          ],
+          [
+            "mayerbalintdev/GYM-One",
+            "NOASSERTION",
+            "224",
+            "2026-06-15",
+            "否",
+            "SPDX 许可证标识不明确或缺失"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "MIT / Apache-2.0 与 GPL / AGPL 自建部署对比及真实成本",
+      "paragraphs": [
+        "确认许可证干净只是第一步，场馆经营者还要了解不同许可协议对二次修改、会员网页访问以及商业化定制的要求。下表仅为信息参考，不构成法律咨询意见；若准备修改代码并向付费会员开放服务，请务必咨询合规律师确认义务范围。",
+        "另外别忘了把 0 美元软件许可费与真实商用软件月费做个理性比较。小型健身房和独立私教如今已有不少低价甚至免费商用方案：Everfit 提供最多 5 名学员的永久免费版（Pro 年付 $16/月），ABC Trainerize 2 名学员年付只要 $9/月，OfferingTree 个人版 $26/月起，RhinoFit 符合条件的小馆 $0 起（Standard $57/月），Gymdesk Micro 接自带支付为 $75/月。自建开源系统通常更适合重视数据自主、需要定制开发，或者想避开 Spark Membership（$199/月）、PushPress Pro（$159/月）这类较高月费的团队；而且前提是有人长期负责服务器运维、备份、升级补丁和支付接口维护。需要明确的是，自建开源系统并不等同于自动获得 PCI-DSS 合规认证或伤害责任保险保障。"
+      ],
+      "table": {
+        "headers": [
+          "许可证类型",
+          "入库数量（星标）",
+          "自建部署参考要点（非法律意见）",
+          "修改后向会员开放网页时的注意点",
+          "更适合的运营团队"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "5 个（13,046 星标）",
+            "宽松型；再分发时需保留原版权声明与许可文本。",
+            "通常允许闭源定制与对外商业托管服务。",
+            "计划开发私有定制模块或独立品牌界面的工作室与开发者。"
+          ],
+          [
+            "Apache-2.0",
+            "1 个（657 星标）",
+            "宽松型；附带明确专利授权条款，需保留声明与改动说明。",
+            "满足声明要求后，通常允许闭源扩展与商业使用。",
+            "希望专利条款更清晰、准备长期做商业改造的技术团队。"
+          ],
+          [
+            "GPL-2.0 / GPL-3.0",
+            "3 个（7,709 星标）",
+            "互惠型；对外分发的衍生作品须沿用同类 GPL 许可。",
+            "原样自建与对外分发义务不同，具体边界须由律师确认。",
+            "直接部署官方预约或俱乐部工具、不对外出售修改版的场馆。"
+          ],
+          [
+            "AGPL-3.0",
+            "5 个（34,014 星标）",
+            "强网络互惠型；远程网络使用同样可能触发公开源码要求。",
+            "若会员通过网络访问修改后的网页版，需准备向用户提供对应修改源码。",
+            "接受公开源码改进或仅原样使用官方版本的俱乐部。"
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "wger 和 SparkyFitness 都有 7,000 多星标，为什么没算进 55,426 总星标？",
+      "a": "55,426 星标只统计同时通过三项门槛（未归档、SPDX 清晰、具备图标与预览图）的 14 个入库项目。wger-project/wger（7,458 星标，AGPL-3.0）因为缺少图标或首页预览截图被列入 4 个预览缺失未入库项；CodeWithCJ/SparkyFitness（7,589 星标）因为 GitHub 标注许可证为 NOASSERTION 被列入排除项。"
+    },
+    {
+      "q": "“预览缺失未入库”和“因许可排除”有什么实质区别？",
+      "a": "预览缺失项目（wger、alf.io、Flex、FitMart，合计 9,955 星标）许可证清晰标准（AGPL-3.0、GPL-3.0 或 MIT）且在 2026 年 12 月仍有推送，只是缺少可视化目录所需的图标或首页截图；排除项目（SparkyFitness、workout-tracker、wingfit、GYM-One，合计 9,618 星标）缺少清晰的 SPDX 标识（NOASSERTION），因此不能纳入清晰 SPDX 清单。"
+    },
+    {
+      "q": "健身房改了 openGym（AGPL-3.0）后给付费会员用，必须公开代码吗？",
+      "a": "按照 AGPL-3.0 的一般条款，若向远程用户提供经修改的网络服务，通常需要向这些用户提供对应修改后的源代码。具体义务取决于你的部署架构和修改方式，本文仅为信息参考，正式上线前请咨询合规律师。"
+    },
+    {
+      "q": "什么时候该优先选 MIT 或 Apache-2.0，而不是 GPL / AGPL？",
+      "a": "如果你计划做闭源二次开发、私有业务插件或商业化多店产品，优先评估 MIT（如 Workout.cool、Open Wearables、Gymie、fud-ai、GymCoach）或 Apache-2.0（ironm）。若只是原样部署官方系统或愿意共享改动，则可充分利用高星标的 openGym、Easy!Appointments、GymMane 等项目。"
+    },
+    {
+      "q": "自建 0 美元开源系统一定比买商用 SaaS 省钱吗？",
+      "a": "对小型场馆来说未必如此。商用软件目前也有免费或低价起点：Everfit 5 人内免费，PushPress Free 免月费（刷卡 4.99%+$0.30），RhinoFit 合规小馆 $0 起（Standard $57/月），ABC Trainerize 2 人年付 $9/月，OfferingTree 个人版 $26/月，Gymdesk Micro 接自带支付 $75/月。自建必须计入服务器、备份、更新维护和支付对接的人力成本。"
+    },
+    {
+      "q": "这 14 个入库开源项目在 2026 年底都还在活跃更新吗？",
+      "a": "是的。14 个仓库全部未归档，最近推送日期都在 2026 年 12 月 10 日至 12 月 25 日之间，其中 6 个项目在 12 月 25 日当天有新提交。正式投入使用前，仍建议查看具体版本发布节奏、问题响应速度和安全公告。"
+    },
+    {
+      "q": "使用清晰 SPDX 许可证的开源软件，能替代 PCI-DSS 或伤害责任合规认证吗？",
+      "a": "不能。SPDX 核查只涉及开源代码版权许可和更新活跃度，绝不构成 PCI-DSS 合规签发、支付安全审计、伤害责任认证、医疗建议、临床康复指导或补剂及药物剂量指导。"
+    }
+  ],
+  "sources": [
+    { "label": "DuarteSantos8/openGym（AGPL-3.0，27,665 星标）", "url": "https://github.com/DuarteSantos8/openGym" },
+    { "label": "Snouzy/workout-cool（MIT，8,759 星标）", "url": "https://github.com/Snouzy/workout-cool" },
+    { "label": "alextselegidis/easyappointments（GPL-3.0，4,566 星标）", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "the-momentum/open-wearables（MIT，2,930 星标）", "url": "https://github.com/the-momentum/open-wearables" },
+    { "label": "InlitX/GymMane（GPL-3.0，2,651 星标）", "url": "https://github.com/InlitX/GymMane" },
+    { "label": "endurain-project/endurain（AGPL-3.0，2,478 星标）", "url": "https://github.com/endurain-project/endurain" },
+    { "label": "dreeveapp/dreeve（AGPL-3.0，2,264 星标）", "url": "https://github.com/dreeveapp/dreeve" },
+    { "label": "OpenStrap/edge（AGPL-3.0，1,219 星标）", "url": "https://github.com/OpenStrap/edge" },
+    { "label": "thetahealth/ironm（Apache-2.0，657 星标）", "url": "https://github.com/thetahealth/ironm" },
+    { "label": "apoorvdarshan/fud-ai（MIT，616 星标）", "url": "https://github.com/apoorvdarshan/fud-ai" },
+    { "label": "lubusIN/gymie（MIT，526 星标）", "url": "https://github.com/lubusIN/gymie" },
+    { "label": "Admidio/admidio（GPL-2.0，492 星标）", "url": "https://github.com/Admidio/admidio" },
+    { "label": "Cawlumm/lyftr（AGPL-3.0，388 星标）", "url": "https://github.com/Cawlumm/lyftr" },
+    { "label": "gymcoach-app/gymcoach（MIT，215 星标）", "url": "https://github.com/gymcoach-app/gymcoach" }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "slug": "martial-arts-and-boutique-booking-pricing-2026",
+  "title": "Martial Arts & Boutique Studio Booking Pricing (2026)",
+  "subtitle": "Flat unlimited-student dojo billing compared with member bands, active-customer tiers, transaction-fee models, and zero-revenue-fee creator suites.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "PaceManakin catalogs publicly visible software prices and open-source licenses for gym and studio budgeting only. Nothing here constitutes medical advice, clinical rehabilitation guidance, supplement or drug dosing, injury-liability certification, or PCI-DSS compliance sign-off. Confirm processing fees and multi-location tiers directly with vendors.",
+  "sections": [
+    {
+      "heading": "Why Martial Arts Dojos and Boutique Studios Face Different Pricing Traps",
+      "paragraphs": [
+        "Martial arts academies, yoga rooms, Pilates studios, and barre collectives rarely scale like a traditional open-gym fitness club. A Brazilian jiu-jitsu or karate dojo typically retains families for years and grows headcount rapidly across kids and adult classes, which punishes software priced by narrow student bands. By contrast, a solo yoga teacher or neighborhood boutique studio often starts with modest monthly revenue, fluctuating class packs, and one or two instructors, where a steep monthly base fee or an unexamined percentage transaction fee can quietly absorb margin.",
+        "Across PaceManakin's 158-item verified 2026 directory (31 gym-membership, 28 boutique-studio, 27 martial-arts, 38 personal-training, and 34 access-billing listings), only 22 commercial and freemium vendors publish clear USD rate cards alongside 14 active clean-SPDX open-source projects, while 122 vendors stay quote-only. Those 22 published rate cards represent 36 modeled plans in the PaceManakin budget calculator. This guide isolates the nine publicly priced platforms most frequently shortlisted by martial arts schools and boutique studios so owners can evaluate real 12-month spend before booking sales demos."
+      ],
+      "bullets": [
+        "Flat unlimited-student billing: Spark Membership charges $199/mo with unlimited students, protecting fast-growing dojos from stepping into higher member tiers.",
+        "Member-count and customer-count bands: Gymdesk scales across four member bands (with a built-in surcharge if you decline Gymdesk Payments), while TeamUp charges $119/mo for 0–100 active customers.",
+        "Staff-seat ladders: Fitli charges by team user count ($49 to $149/mo), and OfferingTree separates solo teachers ($26/mo) from studio teams ($100/mo).",
+        "Transaction-fee hybrids vs zero-revenue-fee suites: Arketa lowers its base entry fee to $59/mo Lite (from 5.9%+$0.30 per transaction), whereas Marvelous advertises zero revenue fees across higher flat monthly subscriptions."
+      ]
+    },
+    {
+      "heading": "2026 Verified Rate-Card Matrix: Nine Platforms Side by Side",
+      "paragraphs": [
+        "Every figure below comes directly from publicly verified 2026 vendor pricing pages cataloged by PaceManakin as of December 25, 2026. All prices are in USD and exclude separate merchant card-processing negotiations unless the vendor publishes a stated rate. Note that annualized monthly figures show effective cost per month when billed upfront for 12 months."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category",
+          "Pricing Model",
+          "Monthly List Price",
+          "Annual / Promo Terms",
+          "Key Scope & Conditions"
+        ],
+        "rows": [
+          [
+            "Spark Membership",
+            "Martial Arts",
+            "Flat unlimited tier",
+            "$199/mo ($2,388/yr)",
+            "$199/mo (no separate annual discount listed)",
+            "Unlimited students, $0 setup, $0 data migration, 30-day free trial."
+          ],
+          [
+            "Gymdesk",
+            "Gym / Martial Arts",
+            "Member bands (with / without payments)",
+            "$75/$100/$150/$200 with Gymdesk Payments; $100/$125/$175/$240 without",
+            "Same published monthly bands (no separate annual rate listed)",
+            "Micro <=50; Small 51–100; Medium 101–150; Large band above 150."
+          ],
+          [
+            "RhinoFit",
+            "Gym / Martial Arts",
+            "Freemium flat tiers",
+            "Start Up $0; Standard $57; higher tiers $99 / $149",
+            "Published at $0 / $57 / $99 / $149 per month",
+            "Start Up $0/mo applies only to qualifying small operations."
+          ],
+          [
+            "TeamUp",
+            "Boutique Studio",
+            "Active customer bands",
+            "$119/mo (0–100 active customers)",
+            "50% promo: $59.50/mo first 6 months for new US studios ($1,071 yr 1)",
+            "Regular $1,428/yr for 0–100 band; higher tiers scale by customer band."
+          ],
+          [
+            "Arketa",
+            "Boutique Studio",
+            "Low base + transaction fee",
+            "Lite $59/mo ($708/yr); Marketing Suite +$99/mo",
+            "2 months free annual on Lite ($590/yr = $49.17/mo effective)",
+            "Lite includes 1 admin login, from 5.9%+$0.30 tx; confirm annual discount on add-ons."
+          ],
+          [
+            "OfferingTree",
+            "Boutique Studio",
+            "Solo vs Studio flat",
+            "Solo from $26/mo ($312/yr); Studio/team from $100/mo ($1,200/yr)",
+            "Starts at $26/mo solo / $100/mo studio",
+            "Built for independent yoga instructors upgrading into multi-teacher studios."
+          ],
+          [
+            "Marvelous",
+            "Boutique Studio",
+            "Zero-revenue-fee tiers",
+            "Essentials $79; Solo $125; Pro $179",
+            "Essentials $66/mo ($790/yr); Solo $104/mo; Pro $149/mo",
+            "Zero platform revenue fees; Pro covers 15 instructors."
+          ],
+          [
+            "Punchpass",
+            "Boutique Studio",
+            "Fixed class-pass tiers",
+            "$59 / $99 / $149 per month",
+            "12% off annual: $623 ($51.92/mo) / $1,045 ($87.08/mo) / $1,574 ($131.17/mo)",
+            "Saves $85, $143, or $214 per year respectively when paid annually."
+          ],
+          [
+            "Fitli",
+            "Boutique Studio",
+            "Staff-seat tiers",
+            "Solo (1 user) $49; Grow (<=5) $89; Expand (<=10) $109; Enterprise (11+) $149",
+            "Solo $490/yr ($40.83/mo); Grow $890/yr ($74.17/mo)",
+            "Only Solo and Grow list verified annual prepay totals in this audit."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Martial Arts Dojo Math: Spark Membership vs Gymdesk and RhinoFit",
+      "paragraphs": [
+        "Owners comparing martial arts software usually debate one core question: pay $199/mo upfront for Spark Membership's flat unlimited-student plan, or start cheaper on Gymdesk or RhinoFit and accept tier upgrades as enrollment rises. Because Spark Membership charges $0 setup and $0 data migration alongside a 30-day free trial, switching costs are transparent on day one, keeping steady annual software spend locked at $2,388/yr whether the school teaches 60 students or 400 students.",
+        "Gymdesk reverses that calculus for smaller academies. If you adopt Gymdesk Payments, Micro (<=50 members) costs $75/mo ($900/yr), Small (51–100 members) costs $100/mo ($1,200/yr), and Medium (101–150 members) costs $150/mo ($1,800/yr). All three undercut Spark Membership by $1,488, $1,188, and $588 per year respectively. However, the picture flips inside Gymdesk's Large tier: with Gymdesk Payments it climbs to $200/mo ($2,400/yr), sitting $1/mo ($12/yr) above Spark Membership. If a school refuses Gymdesk Payments and keeps an external processor, Gymdesk adds $25/mo on the first three bands and $40/mo on Large, raising Large to $240/mo ($2,880/yr)—a full $492/yr above Spark Membership.",
+        "RhinoFit remains the lowest published entry price in the martial arts and general-gym cluster. Qualifying small operations can launch on Start Up at $0/mo, while Standard sits at $57/mo ($684/yr). Even RhinoFit's two higher published tiers at $99/mo ($1,188/yr) and $149/mo ($1,788/yr) undercut Spark Membership's $199/mo by $1,200/yr and $600/yr respectively. Schools should still confirm which belt-testing, SMS automation, contract billing, and door-access features reside inside Standard versus the $99 and $149 tiers before finalizing a switch."
+      ],
+      "table": {
+        "headers": [
+          "Dojo Enrollment Profile",
+          "Spark Membership",
+          "Gymdesk (w/ Payments)",
+          "Gymdesk (w/o Payments)",
+          "RhinoFit Standard ($57/mo)",
+          "Annual Delta vs Spark (Gymdesk w/ Pay / w/o Pay)"
+        ],
+        "rows": [
+          [
+            "Micro Dojo (<=50 students)",
+            "$199/mo ($2,388/yr)",
+            "$75/mo ($900/yr)",
+            "$100/mo ($1,200/yr)",
+            "$57/mo ($684/yr)",
+            "Saves $1,488/yr / Saves $1,188/yr"
+          ],
+          [
+            "Small Dojo (51–100 students)",
+            "$199/mo ($2,388/yr)",
+            "$100/mo ($1,200/yr)",
+            "$125/mo ($1,500/yr)",
+            "$57/mo ($684/yr)",
+            "Saves $1,188/yr / Saves $888/yr"
+          ],
+          [
+            "Medium Dojo (101–150 students)",
+            "$199/mo ($2,388/yr)",
+            "$150/mo ($1,800/yr)",
+            "$175/mo ($2,100/yr)",
+            "$57/mo ($684/yr)",
+            "Saves $588/yr / Saves $288/yr"
+          ],
+          [
+            "Large Dojo (151+ students)",
+            "$199/mo ($2,388/yr)",
+            "$200/mo ($2,400/yr)",
+            "$240/mo ($2,880/yr)",
+            "$99–$149/mo higher tiers ($1,188–$1,788/yr)",
+            "+$12/yr more / +$492/yr more"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Boutique Studio Booking: TeamUp, Punchpass, Fitli, and OfferingTree",
+      "paragraphs": [
+        "Boutique fitness studios often choose scheduling software based on the single constraint that hits them first: active customer count, instructor/staff logins, or simplicity of class-pass selling. Comparing TeamUp, Punchpass, Fitli, and OfferingTree exposes how differently four $26-to-$149 platforms react as a studio hires more teachers or expands its active roster.",
+        "OfferingTree gives solo yoga and Pilates practitioners the lowest fixed base at $26/mo ($312/yr), making it well suited for an independent teacher building a local schedule before hiring assistants. Once a studio adds team operations, OfferingTree's studio and team plans jump to $100/mo ($1,200/yr)—an increase of $74/mo ($888/yr). TeamUp sits above that line at $119/mo for 0–100 active customers ($1,428/yr regular), though new US studios qualify for a 50% promo during the first 6 months ($59.50/mo), trimming Year 1 spend to $1,071 (6 × $59.50 + 6 × $119 = $357 + $714, saving $357 in year one). Teams must budget for the Month-7 renewal jump back to $119/mo and confirm higher active-customer bands if attendance exceeds 100.",
+        "Punchpass avoids per-staff surprises and lists straightforward flat tiers at $59, $99, and $149 per month, with a 12% annual discount bringing those totals down to $623/yr ($51.92/mo, saving $85/yr), $1,045/yr ($87.08/mo, saving $143/yr), and $1,574/yr ($131.17/mo, saving $214/yr). Fitli prices explicitly by team size: Solo (1 user) starts at $49/mo ($490/yr, saving $98/yr over $588 monthly), Grow (<=5 users) runs $89/mo ($890/yr, saving $178/yr over $1,068 monthly), Expand (<=10 users) is $109/mo ($1,308/yr on monthly billing), and Enterprise (11+ users) is $149/mo ($1,788/yr on monthly billing). Notice how a solo instructor saves $178/yr on Fitli Solo ($490/yr) versus monthly Punchpass Basic, while a studio with 11+ staff pays the same $149/mo monthly list rate on Fitli Enterprise as Punchpass's top tier—making annual-discount availability and included booking features the deciding factor."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "Scaling Driver",
+          "Monthly Rate",
+          "Annualized Monthly Cost",
+          "12-Month Total Spend",
+          "Annual Savings vs Monthly"
+        ],
+        "rows": [
+          [
+            "OfferingTree Solo",
+            "Single practitioner",
+            "$26/mo",
+            "$26.00/mo (published start)",
+            "$312/yr",
+            "N/A (single start rate listed)"
+          ],
+          [
+            "OfferingTree Studio / Team",
+            "Team & studio ops",
+            "$100/mo",
+            "$100.00/mo (published start)",
+            "$1,200/yr",
+            "N/A (single start rate listed)"
+          ],
+          [
+            "TeamUp Standard (0–100)",
+            "Active customer band",
+            "$119/mo",
+            "$89.25/mo (Yr 1 US promo avg)",
+            "$1,071 yr 1 / $1,428 ongoing",
+            "$357 yr 1 (50% off first 6 mo)"
+          ],
+          [
+            "Punchpass Entry ($59)",
+            "Class-pass feature tier",
+            "$59/mo",
+            "$51.92/mo",
+            "$623/yr ($708 monthly)",
+            "$85/yr (12% off)"
+          ],
+          [
+            "Punchpass Mid ($99)",
+            "Class-pass feature tier",
+            "$99/mo",
+            "$87.08/mo",
+            "$1,045/yr ($1,188 monthly)",
+            "$143/yr (12% off)"
+          ],
+          [
+            "Punchpass Top ($149)",
+            "Class-pass feature tier",
+            "$149/mo",
+            "$131.17/mo",
+            "$1,574/yr ($1,788 monthly)",
+            "$214/yr (12% off)"
+          ],
+          [
+            "Fitli Solo (1 user)",
+            "User / staff seats",
+            "$49/mo",
+            "$40.83/mo",
+            "$490/yr ($588 monthly)",
+            "$98/yr"
+          ],
+          [
+            "Fitli Grow (<=5 users)",
+            "User / staff seats",
+            "$89/mo",
+            "$74.17/mo",
+            "$890/yr ($1,068 monthly)",
+            "$178/yr"
+          ],
+          [
+            "Fitli Expand (<=10 users)",
+            "User / staff seats",
+            "$109/mo",
+            "Monthly list rate verified",
+            "$1,308/yr (monthly)",
+            "Confirm annual terms directly"
+          ],
+          [
+            "Fitli Enterprise (11+ users)",
+            "User / staff seats",
+            "$149/mo",
+            "Monthly list rate verified",
+            "$1,788/yr (monthly)",
+            "Confirm annual terms directly"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Arketa vs Zero-Revenue-Fee Marvelous: Exact Breakeven Revenue Math",
+      "paragraphs": [
+        "At first glance, Arketa Lite at $59/mo (or $590/yr with 2 months free, equal to $49.17/mo) looks cheaper than Marvelous Essentials ($79/mo monthly, or $790/yr displayed as $66/mo annual), Marvelous Solo ($125/mo monthly, $104/mo annual), and Marvelous Pro ($179/mo monthly, $149/mo annual for 15 instructors). However, Arketa Lite charges from 5.9% + $0.30 per transaction and limits accounts to 1 admin login, while Marvelous charges zero platform revenue fees. Studios must calculate the exact monthly gross sales where Arketa's transaction charge erases its lower base subscription.",
+        "The breakeven formula using published vendor figures is straightforward: Breakeven Monthly Gross Revenue = (Marvelous Base − Arketa Base) ÷ (0.059 + $0.30 ÷ Average Ticket). Because every transaction adds a flat $0.30 fee on top of 5.9%, lower average tickets push the effective percentage higher: 7.10% at a $25 drop-in class, 6.50% at a $50 workshop, 6.20% at a $100 class pack, and 6.10% at a $150 monthly membership. Note carefully: this comparison evaluates stated platform rates directly; external card-processing fees charged separately on zero-revenue-fee plans are not modeled because they depend on your merchant agreement, so always confirm effective net payouts with both vendors.",
+        "The results are striking. On monthly billing comparing Arketa Lite ($59) against Marvelous Essentials ($79), the base gap is just $20/mo—meaning Arketa becomes more expensive past $281.69/mo in $25 drop-ins (about 11.3 transactions) or $322.58/mo at a $100 average ticket (3.2 transactions). Even against Marvelous Pro ($179/mo, 15 instructors), the $120/mo base gap vanishes at $1,690.14/mo in $25 drop-ins or $1,935.48/mo at a $100 average ticket. And if a studio adds Arketa's Marketing Suite (+$99/mo), raising its monthly base to $158/mo, Marvelous Essentials ($79) and Solo ($125) are already cheaper at $0 in revenue, while Marvelous Pro ($179) breaks even at just $338.71/mo in sales at a $100 ticket."
+      ],
+      "table": {
+        "headers": [
+          "Comparison Scenario",
+          "Monthly Base Gap",
+          "Pure 5.9% Only",
+          "Breakeven @ $25 Ticket (7.10%)",
+          "Breakeven @ $50 Ticket (6.50%)",
+          "Breakeven @ $100 Ticket (6.20%)",
+          "Breakeven @ $150 Ticket (6.10%)"
+        ],
+        "rows": [
+          [
+            "Monthly: Arketa Lite ($59) vs Marvelous Essentials ($79)",
+            "$20.00/mo",
+            "$338.98/mo",
+            "$281.69 (11.3 tx)",
+            "$307.69 (6.2 tx)",
+            "$322.58 (3.2 tx)",
+            "$327.87 (2.2 tx)"
+          ],
+          [
+            "Monthly: Arketa Lite ($59) vs Marvelous Solo ($125)",
+            "$66.00/mo",
+            "$1,118.64/mo",
+            "$929.58 (37.2 tx)",
+            "$1,015.38 (20.3 tx)",
+            "$1,064.52 (10.6 tx)",
+            "$1,081.97 (7.2 tx)"
+          ],
+          [
+            "Monthly: Arketa Lite ($59) vs Marvelous Pro ($179)",
+            "$120.00/mo",
+            "$2,033.90/mo",
+            "$1,690.14 (67.6 tx)",
+            "$1,846.15 (36.9 tx)",
+            "$1,935.48 (19.4 tx)",
+            "$1,967.21 (13.1 tx)"
+          ],
+          [
+            "Annual: Arketa Lite ($49.17) vs Marvelous Essentials ($65.83 = $790/yr)",
+            "$16.67/mo",
+            "$282.49/mo",
+            "$234.74 (9.4 tx)",
+            "$256.41 (5.1 tx)",
+            "$268.82 (2.7 tx)",
+            "$273.22 (1.8 tx)"
+          ],
+          [
+            "Annual: Arketa Lite ($49.17) vs Marvelous Solo ($104)",
+            "$54.83/mo",
+            "$929.38/mo",
+            "$772.30 (30.9 tx)",
+            "$843.59 (16.9 tx)",
+            "$884.41 (8.8 tx)",
+            "$898.91 (6.0 tx)"
+          ],
+          [
+            "Annual: Arketa Lite ($49.17) vs Marvelous Pro ($149)",
+            "$99.83/mo",
+            "$1,692.09/mo",
+            "$1,406.10 (56.2 tx)",
+            "$1,535.90 (30.7 tx)",
+            "$1,610.22 (16.1 tx)",
+            "$1,636.61 (10.9 tx)"
+          ],
+          [
+            "Monthly: Arketa + Marketing Suite ($158) vs Marvelous Essentials ($79)",
+            "−$79.00/mo",
+            "Marvelous cheaper at $0",
+            "$0 (save $79+)",
+            "$0 (save $79+)",
+            "$0 (save $79+)",
+            "$0 (save $79+)"
+          ],
+          [
+            "Monthly: Arketa + Marketing Suite ($158) vs Marvelous Pro ($179)",
+            "$21.00/mo",
+            "$355.93/mo",
+            "$295.77 (11.8 tx)",
+            "$323.08 (6.5 tx)",
+            "$338.71 (3.4 tx)",
+            "$344.26 (2.3 tx)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Total Monthly Stated Cost Ladder ($0 to $10,000 Gross Revenue)",
+      "paragraphs": [
+        "To visualize how quickly stated percentage charges compound as a boutique studio grows, the table below compares monthly-billed Arketa Lite ($59 + 5.9% + $0.30/tx) and Arketa Lite with Marketing Suite ($158 + 5.9% + $0.30/tx) against all three monthly Marvelous tiers using a $100 average order value (for example, 10 sales at $1,000/mo or 100 sales at $10,000/mo).",
+        "At $1,000/mo in bookings, Arketa Lite's stated fees add $62 ($59 base + $59 percentage + $3 per-transaction fee = $121 total), sitting below Marvelous Solo ($125) and Pro ($179) but already $42 above Essentials ($79). By $5,000/mo, Arketa Lite alone totals $369/mo—$190/mo above Marvelous Pro—and with the Marketing Suite it reaches $468/mo. At $10,000/mo in revenue, the monthly spread between Arketa Lite ($679/mo) and Marvelous Pro ($179/mo) widens to $500/mo ($6,000/yr), underscoring why revenue-fee clauses matter far more than intro base prices once sales stabilize."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Gross Revenue ($100 Avg Ticket)",
+          "Tx Count",
+          "Arketa Lite Total (Stated Fees)",
+          "Arketa + Marketing Suite ($158 Base)",
+          "Marvelous Essentials (0% Platform Fee)",
+          "Marvelous Solo (0% Platform Fee)",
+          "Marvelous Pro (0% Platform Fee)"
+        ],
+        "rows": [
+          ["$0", "0", "$59.00", "$158.00", "$79.00", "$125.00", "$179.00"],
+          ["$500", "5", "$90.00", "$189.00", "$79.00", "$125.00", "$179.00"],
+          ["$1,000", "10", "$121.00", "$220.00", "$79.00", "$125.00", "$179.00"],
+          ["$2,000", "20", "$183.00", "$282.00", "$79.00", "$125.00", "$179.00"],
+          ["$3,000", "30", "$245.00", "$344.00", "$79.00", "$125.00", "$179.00"],
+          ["$5,000", "50", "$369.00", "$468.00", "$79.00", "$125.00", "$179.00"],
+          ["$10,000", "100", "$679.00", "$778.00", "$79.00", "$125.00", "$179.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Buyer Checklist: Selecting Your Platform Without Surprise Fees",
+      "paragraphs": [
+        "No single subscription wins for every dojo or boutique room. Match your current headcount, instructor seats, and monthly checkout volume against the exact billing trigger of each product, then verify every add-on before migrating student waivers or recurring billing. Studios scaling into multiple locations should also benchmark broader multi-site suites such as fitDEGREE ($250/mo first location + $150/mo extra) or WellnessLiving ($69/mo Starter 1 staff, $199/mo Business, $349/mo BusinessPro) once single-site tools feel tight."
+      ],
+      "bullets": [
+        "Solo yoga or Pilates teacher (<$1,000/mo revenue): Start with OfferingTree Solo ($26/mo) or Fitli Solo ($49/mo, $490/yr) to keep fixed burn minimal while testing class retention.",
+        "Micro martial arts dojo (<=50 students): RhinoFit Start Up ($0 qualifying) or Standard ($57/mo) and Gymdesk Micro ($75/mo with Gymdesk Payments) preserve $1,188 to $1,704/yr compared with Spark Membership ($199/mo).",
+        "Growing dojo (150+ students): Compare Spark Membership's flat $199/mo unlimited plan ($0 setup and migration) directly against Gymdesk Large ($200/mo with payments; $240/mo without) and RhinoFit's $99/$149 higher tiers.",
+        "High-revenue boutique or hybrid creator studio (>$2,000/mo sales): Model total effective fees before choosing Arketa Lite (from 5.9%+$0.30 tx plus +$99/mo Marketing Suite); zero-revenue-fee plans like Marvelous ($66/$104/$149 annual) or flat Punchpass tiers ($623/$1,045/$1,574 annual) eliminate percentage growth drag.",
+        "Pre-contract questions to ask every vendor: What is the exact external card-processing rate and payout schedule? Is annual prepay refundable? Are SMS marketing, extra admin logins, and custom-branded apps billed separately? How much notice is required before a promo rate expires (e.g., TeamUp's 6-month US intro)?"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does Spark Membership ($199/mo) become cheaper than Gymdesk?",
+      "a": "With Gymdesk Payments enabled, Gymdesk stays cheaper for Micro (<=50 members at $75/mo), Small (51–100 at $100/mo), and Medium (101–150 at $150/mo). Spark Membership beats Gymdesk once a school reaches Gymdesk's Large tier ($200/mo with Gymdesk Payments, $1/mo more than Spark). Without Gymdesk Payments, Gymdesk Large rises to $240/mo—$41/mo ($492/yr) above Spark Membership's flat unlimited-student plan."
+    },
+    {
+      "q": "Is RhinoFit's $0/mo Start Up plan available to every martial arts school?",
+      "a": "No. RhinoFit publicly restricts the $0/mo Start Up tier to qualifying small operations. Growing studios should budget around RhinoFit Standard at $57/mo ($684/yr) or its higher published tiers at $99/mo and $149/mo, and verify qualification rules and included features directly with RhinoFit."
+    },
+    {
+      "q": "How much does TeamUp actually cost during Year 1 vs Year 2?",
+      "a": "For 0–100 active customers, TeamUp's regular Standard price is $119/mo ($1,428/yr). Qualifying new US studios receive 50% off the first 6 months ($59.50/mo), bringing Year 1 spend to $1,071 (saving $357). Year 2 returns to the full $1,428/yr unless enrollment crosses into a higher active-customer band."
+    },
+    {
+      "q": "At what monthly sales does Arketa Lite cost more than Marvelous?",
+      "a": "Comparing stated platform fees directly (5.9%+$0.30/tx vs zero platform revenue fees) at a $100 average ticket, monthly Arketa Lite ($59) overtakes Marvelous Essentials ($79) at $322.58/mo, Solo ($125) at $1,064.52/mo, and Pro ($179) at $1,935.48/mo. Note that third-party payment-processor fees apply separately on zero-revenue-fee plans, so confirm actual net rates with both vendors."
+    },
+    {
+      "q": "Should a multi-instructor studio choose Punchpass or Fitli?",
+      "a": "Fitli scales by staff/user seats ($49 for 1 user, $89 for <=5, $109 for <=10, $149 for 11+), with verified annual prepay options on Solo ($490/yr) and Grow ($890/yr). Punchpass charges fixed $59/$99/$149 monthly tiers with 12% off annual ($623/$1,045/$1,574). A solo teacher saves on Fitli Solo ($490/yr vs $623/yr), while studios with 6–10+ instructors should compare Punchpass's annual discount against Fitli's Expand ($109/mo) and Enterprise ($149/mo) terms."
+    },
+    {
+      "q": "When should a yoga teacher move from OfferingTree Solo ($26/mo) to Studio ($100/mo)?",
+      "a": "OfferingTree lists $26/mo starting plans for solo practitioners and $100/mo starting plans for studios and teams. Stay on Solo while teaching independently; once additional instructors, shared class schedules, or team workflows are required, plan for the $74/mo ($888/yr) jump and compare $100/mo against Punchpass ($87.08/mo annual mid tier) and Fitli Grow ($74.17/mo annual for <=5 users)."
+    },
+    {
+      "q": "Why do 122 of the 158 PaceManakin cataloged vendors hide pricing behind quotes?",
+      "a": "Multi-location franchises, door-access integrations, custom merchant processing splits, and white-label mobile app packages cause most larger gym and studio software suppliers to withhold public USD rate cards. PaceManakin marks those 122 products as quote-only rather than inventing estimates, focusing its calculator on the 22 publicly verified commercial/freemium vendors (36 modeled plans) and 14 clean-SPDX open-source projects."
+    }
+  ],
+  "sources": [
+    { "label": "Spark Membership Pricing", "url": "https://sparkmembership.com/pricing/" },
+    { "label": "Gymdesk Pricing", "url": "https://gymdesk.com/pricing" },
+    { "label": "RhinoFit Pricing", "url": "https://rhinofit.ca/pricing/" },
+    { "label": "TeamUp Pricing", "url": "https://goteamup.com/pricing/" },
+    { "label": "Arketa Pricing", "url": "https://www.arketa.com/pricing" },
+    { "label": "OfferingTree Pricing", "url": "https://www.offeringtree.com/pricing/" },
+    { "label": "Marvelous Pricing", "url": "https://www.heymarvelous.com/pricing" },
+    { "label": "Punchpass Pricing", "url": "https://punchpass.com/pricing" },
+    { "label": "Fitli Pricing", "url": "https://www.fitli.com/pricing/" }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "slug": "open-source-gym-workout-and-club-audit-2026",
+  "title": "2026 Open-Source Gym, Workout & Club License Audit",
+  "subtitle": "Complete SPDX license and activity verification for 14 active repositories totaling 55,426 stars, plus 4 media-skipped clean-SPDX projects and 4 excluded NOASSERTION repositories.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "PaceManakin catalogs publicly visible software prices and open-source licenses for gym and studio budgeting only. Nothing here constitutes medical advice, clinical rehabilitation guidance, supplement or drug dosing, injury-liability certification, or PCI-DSS compliance sign-off. Confirm processing fees and multi-location tiers directly with vendors.",
+  "sections": [
+    {
+      "heading": "Audit Scope, Gate Rules, and the 2026 Snapshot",
+      "paragraphs": [
+        "Open-source gym, booking, workout-tracking, and club-membership projects let technically capable fitness operators eliminate recurring SaaS license fees—provided the upstream license actually permits their planned deployment and the codebase remains actively maintained. Too many rounded-up GitHub lists blend permissive MIT projects, strict network-copyleft AGPL-3.0 apps, stale forks, and repositories whose LICENSE files trigger ambiguous NOASSERTION flags.",
+        "As of December 25, 2026, PaceManakin reviewed 22 notable open-source fitness, workout, booking, and club repositories alongside 19 commercial, 3 freemium, and 122 quote-only vendors inside its 158-item verified directory (31 gym-membership, 28 boutique-studio, 27 martial-arts, 38 personal-training, and 34 access-billing listings; 36 modeled commercial/freemium plans). To enter the main $0 visual catalog, every open-source project must clear three gates: active maintenance status (archived = false), a clean machine-readable SPDX license identifier, and a verified 1:1 local logo and homepage preview capture. Exactly 14 repositories pass all three gates—totaling 55,426 stars with 0 archived. Another 4 clean-SPDX repositories (9,955 stars) remain omitted from the visual catalog solely due to missing preview media, while 4 repositories (9,618 stars) are excluded outright due to NOASSERTION or missing SPDX identifiers."
+      ],
+      "bullets": [
+        "14 surviving active clean-SPDX repositories: 55,426 combined stars, 0 archived, all pushed between 2026-12-10 and 2026-12-25, cataloged at $0.",
+        "4 media-skipped clean-SPDX repositories: 9,955 combined stars, clean SPDX licenses (AGPL-3.0, GPL-3.0, MIT), skipped only because logo or homepage preview capture was unavailable.",
+        "4 excluded repositories: 9,618 combined stars, all flagged NOASSERTION for ambiguous or missing SPDX license identifiers and kept strictly outside the clean-SPDX catalog.",
+        "Scope reminder: This SPDX and activity audit is informational budgeting material, NOT legal counsel or software security certification."
+      ]
+    },
+    {
+      "heading": "Complete Audit: 14 Surviving Active Clean-SPDX Repositories",
+      "paragraphs": [
+        "The table below lists all 14 active clean-SPDX open-source repositories admitted into PaceManakin's 2026 directory, sorted by GitHub star count. Star counts, SPDX identifiers, last-push dates, archive flags, and repository links reflect our verified December 25, 2026 snapshot. Together they account for 55,426 stars and 0 archived repositories.",
+        "Scale is heavily concentrated at the top: DuarteSantos8/openGym alone holds 27,665 stars—nearly half (49.9%) of the surviving pool—followed by Snouzy/workout-cool (8,759 stars), alextselegidis/easyappointments (4,566 stars), the-momentum/open-wearables (2,930 stars), and InlitX/GymMane (2,651 stars). Every single surviving repository received code pushes within the 15-day window ending December 25, 2026, with six repositories updated on December 25 itself (endurain, dreeve, OpenStrap/edge, fud-ai, admidio, and lyftr)."
+      ],
+      "table": {
+        "headers": [
+          "Display Name",
+          "GitHub Repository",
+          "SPDX License",
+          "Stars",
+          "Last Pushed (pushedAt)",
+          "Archived",
+          "Catalog Slug"
+        ],
+        "rows": [
+          ["openGym", "DuarteSantos8/openGym", "AGPL-3.0", "27,665", "2026-12-24", "No", "opengym-oss"],
+          ["Workout.cool", "Snouzy/workout-cool", "MIT", "8,759", "2026-12-10", "No", "workout-cool"],
+          ["Easy!Appointments", "alextselegidis/easyappointments", "GPL-3.0", "4,566", "2026-12-21", "No", "easyappointments"],
+          ["Open Wearables", "the-momentum/open-wearables", "MIT", "2,930", "2026-12-24", "No", "open-wearables"],
+          ["GymMane", "InlitX/GymMane", "GPL-3.0", "2,651", "2026-12-20", "No", "gymmane-oss"],
+          ["Endurain", "endurain-project/endurain", "AGPL-3.0", "2,478", "2026-12-25", "No", "endurain-oss"],
+          ["Dreeve", "dreeveapp/dreeve", "AGPL-3.0", "2,264", "2026-12-25", "No", "dreeve-oss"],
+          ["OpenStrap Edge", "OpenStrap/edge", "AGPL-3.0", "1,219", "2026-12-25", "No", "openstrap-oss"],
+          ["ironm", "thetahealth/ironm", "Apache-2.0", "657", "2026-12-18", "No", "ironm-oss"],
+          ["fud-ai", "apoorvdarshan/fud-ai", "MIT", "616", "2026-12-25", "No", "fud-ai-oss"],
+          ["Gymie", "lubusIN/gymie", "MIT", "526", "2026-12-22", "No", "gymie-oss"],
+          ["Admidio", "Admidio/admidio", "GPL-2.0", "492", "2026-12-25", "No", "admidio-oss"],
+          ["Lyftr", "Cawlumm/lyftr", "AGPL-3.0", "388", "2026-12-25", "No", "lyftr-oss"],
+          ["GymCoach", "gymcoach-app/gymcoach", "MIT", "215", "2026-12-10", "No", "gymcoach-oss"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Distribution and Star Concentration",
+      "paragraphs": [
+        "Looking strictly at the 14 surviving catalog entries, strong copyleft licenses dominate total community attention even though MIT ties AGPL-3.0 by repository count. Five AGPL-3.0 projects represent 34,014 stars (61.4% of the 55,426-star total), while three GPL projects (two GPL-3.0 and one GPL-2.0) add another 7,709 stars (13.9%). Combined, copyleft repositories account for 41,723 stars—three-quarters (75.3%) of the entire verified catalog.",
+        "By contrast, permissive licenses cover six of the 14 repositories (42.9% by repo count) and 13,703 stars (24.7% by star share): five MIT repositories total 13,046 stars (23.5%), led by Workout.cool and Open Wearables, and one Apache-2.0 repository (thetahealth/ironm) contributes 657 stars (1.2%). That split explains why fitness businesses planning closed-source customization or hosted commercial offerings should check exact SPDX tags before picking a base repository."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Repo Count",
+          "Combined Stars",
+          "Share of 55,426 Stars",
+          "Included Repositories"
+        ],
+        "rows": [
+          [
+            "AGPL-3.0",
+            "5",
+            "34,014",
+            "61.4%",
+            "openGym, endurain, dreeve, OpenStrap/edge, lyftr"
+          ],
+          [
+            "MIT",
+            "5",
+            "13,046",
+            "23.5%",
+            "workout-cool, open-wearables, fud-ai, gymie, gymcoach"
+          ],
+          [
+            "GPL-3.0",
+            "2",
+            "7,217",
+            "13.0%",
+            "easyappointments, GymMane"
+          ],
+          [
+            "Apache-2.0",
+            "1",
+            "657",
+            "1.2%",
+            "ironm"
+          ],
+          [
+            "GPL-2.0",
+            "1",
+            "492",
+            "0.9%",
+            "admidio"
+          ],
+          [
+            "Total Surviving Pool",
+            "14",
+            "55,426",
+            "100.0%",
+            "0 archived; all pushed 2026-12-10 through 2026-12-25"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4 Media-Skipped Clean-SPDX Repositories (Not in Visual Catalog)",
+      "paragraphs": [
+        "Transparency requires distinguishing a licensing problem from a catalog presentation gap. Four additional repositories passed our clean-SPDX check and showed active pushes between December 15 and December 24, 2026, totaling 9,955 stars—most notably wger-project/wger (7,458 stars, AGPL-3.0) and alfio-event/alf.io (1,640 stars, GPL-3.0). None of these four appear inside the PaceManakin 158-item visual directory because our verification pipeline enforces a strict 1:1 local logo and homepage preview requirement, and preview capture was unavailable at audit time.",
+        "If your engineering team evaluates self-hosted gym or event-ticketing software independently, these four projects hold unambiguous standard SPDX identifiers according to our audit record and merit review alongside the 14 cataloged projects—just keep in mind they are intentionally excluded from the 55,426-star surviving visual catalog sum."
+      ],
+      "table": {
+        "headers": [
+          "GitHub Repository",
+          "SPDX License",
+          "Stars",
+          "Last Pushed (pushedAt)",
+          "Visual Catalog Status",
+          "Documented Reason"
+        ],
+        "rows": [
+          [
+            "wger-project/wger",
+            "AGPL-3.0",
+            "7,458",
+            "2026-12-22",
+            "Skipped (not in catalog)",
+            "Missing logo or homepage preview capture"
+          ],
+          [
+            "alfio-event/alf.io",
+            "GPL-3.0",
+            "1,640",
+            "2026-12-15",
+            "Skipped (not in catalog)",
+            "Missing logo or homepage preview capture"
+          ],
+          [
+            "brandonp2412/Flex",
+            "MIT",
+            "466",
+            "2026-12-24",
+            "Skipped (not in catalog)",
+            "Missing logo or homepage preview capture"
+          ],
+          [
+            "parthbuilds-community/FitMart",
+            "MIT",
+            "391",
+            "2026-12-22",
+            "Skipped (not in catalog)",
+            "Missing logo or homepage preview capture"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4 Excluded OSS Repositories (NOASSERTION / Ambiguous SPDX)",
+      "paragraphs": [
+        "Separately from the media-skipped list, four well-known repositories totaling 9,618 stars were excluded entirely from PaceManakin's clean-SPDX catalog because GitHub reports their license as NOASSERTION—meaning an automated SPDX parser cannot confirm a standard unmodified license file. That label commonly appears when a project edits license boilerplate, mixes multiple license notices in one file, attaches custom non-commercial clauses, or lacks a standardized machine-readable license declaration.",
+        "Exclusion does not prove a repository is proprietary or unusable; CodeWithCJ/SparkyFitness (7,589 stars, pushed 2026-12-25) and jovandeginste/workout-tracker (1,265 stars, pushed 2026-12-24) are visibly active, and none of the four are archived. Meanwhile, itskovacs/wingfit (540 stars) last received a push on 2025-08-11—more than 16 months before this audit—and mayerbalintdev/GYM-One (224 stars) was last pushed on 2026-06-15. Teams considering any NOASSERTION project should read every root license file and notice personally (or seek counsel) before deploying it commercially."
+      ],
+      "table": {
+        "headers": [
+          "GitHub Repository",
+          "Reported License",
+          "Stars",
+          "Last Pushed (pushedAt)",
+          "Archived",
+          "Exclusion Reason"
+        ],
+        "rows": [
+          [
+            "CodeWithCJ/SparkyFitness",
+            "NOASSERTION",
+            "7,589",
+            "2026-12-25",
+            "No",
+            "Ambiguous/missing SPDX license identifier"
+          ],
+          [
+            "jovandeginste/workout-tracker",
+            "NOASSERTION",
+            "1,265",
+            "2026-12-24",
+            "No",
+            "Ambiguous/missing SPDX license identifier"
+          ],
+          [
+            "itskovacs/wingfit",
+            "NOASSERTION",
+            "540",
+            "2025-08-11",
+            "No",
+            "Ambiguous/missing SPDX license identifier (also oldest push)"
+          ],
+          [
+            "mayerbalintdev/GYM-One",
+            "NOASSERTION",
+            "224",
+            "2026-06-15",
+            "No",
+            "Ambiguous/missing SPDX license identifier"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "MIT / Apache-2.0 vs GPL / AGPL Self-Hosting Comparison & Total Cost Reality",
+      "paragraphs": [
+        "Choosing a clean-SPDX license is only half the decision; operators also need to understand how each license treats modifications, member-facing web portals, and proprietary add-ons. The summary table below is strictly informational and does NOT constitute legal counsel—confirm compliance obligations with qualified counsel before modifying, redistributing, or hosting code for paying clients.",
+        "Equally important is comparing '$0 software license' against actual commercial prices in 2026. Small gyms and solo coaches already have low-cost or free commercial options: Everfit offers Forever Free for up to 5 clients ($16/mo annual Pro), ABC Trainerize starts at $9/mo annual for 2 clients, OfferingTree starts at $26/mo solo, RhinoFit Start Up is $0 qualifying or $57/mo Standard, and Gymdesk Micro is $75/mo (with Gymdesk Payments). Self-hosting pays off mainly when you want full data ownership, custom integrations, or escape from per-member SaaS tiers like Spark Membership ($199/mo) and PushPress Pro ($159/mo)—and only if you already have engineering capacity for hosting, backups, patching, uptime monitoring, and payment-gateway integration. Remember: self-hosting open-source software does not deliver automatic PCI-DSS compliance sign-off or liability insurance."
+      ],
+      "table": {
+        "headers": [
+          "License Family",
+          "Surviving Repos (Stars)",
+          "Key Self-Hosting Note (Informational Only)",
+          "Modified Network/SaaS Portal Consideration",
+          "Best-Fit Operator Profile"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "5 repos (13,046 stars)",
+            "Permissive; retain copyright notice and license text when redistributing.",
+            "Generally allows closed-source customization and hosted commercial use.",
+            "Studios or SaaS builders wanting private custom modules or white-labeling."
+          ],
+          [
+            "Apache-2.0",
+            "1 repo (657 stars)",
+            "Permissive with stated patent-grant clause and notice/change-log rules.",
+            "Generally permits proprietary extensions provided notice terms are met.",
+            "Engineering teams prioritizing clearer patent terms when building commercial tools."
+          ],
+          [
+            "GPL-2.0 / GPL-3.0",
+            "3 repos (7,709 stars)",
+            "Copyleft; distributed derivatives must remain under matching GPL terms.",
+            "Internal/hosted unmodified use differs from distribution; confirm exact triggers with counsel.",
+            "Gyms deploying standard self-hosted booking/club apps without redistributing forks."
+          ],
+          [
+            "AGPL-3.0",
+            "5 repos (34,014 stars)",
+            "Strong network copyleft extending source-availability rules to remote users.",
+            "If members interact with a modified web version over a network, plan to share those modified sources.",
+            "Clubs comfortable operating transparently or keeping upstream code unmodified."
+          ]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does PaceManakin report 55,426 OSS stars when wger and SparkyFitness have over 7,000 stars each?",
+      "a": "The 55,426-star sum covers only the 14 surviving active clean-SPDX repositories that also passed our 1:1 verified logo and homepage preview gate. wger-project/wger (7,458 stars, AGPL-3.0) sits in our 4-repo media-skipped list because preview capture was unavailable, while CodeWithCJ/SparkyFitness (7,589 stars) sits in the 4-repo excluded list because GitHub flags its license as NOASSERTION."
+    },
+    {
+      "q": "What is the practical difference between 'media-skipped' and 'excluded' repositories?",
+      "a": "Media-skipped projects (wger, alf.io, Flex, FitMart — 9,955 combined stars) all have clean, standard SPDX identifiers (AGPL-3.0, GPL-3.0, or MIT) and active December 2026 pushes, missing only logo or homepage preview capture for our visual directory. Excluded projects (SparkyFitness, workout-tracker, wingfit, GYM-One — 9,618 combined stars) lack unambiguous SPDX identifiers (NOASSERTION), so we keep them out of the clean-SPDX catalog."
+    },
+    {
+      "q": "Can a gym modify an AGPL-3.0 app like openGym for paying members without releasing code?",
+      "a": "Under AGPL-3.0, network interaction with a modified version generally triggers a requirement to offer corresponding modified source code to those remote users. Because licensing obligations depend on your exact architecture and distribution model, treat this as informational guidance only and verify your plan with qualified legal counsel."
+    },
+    {
+      "q": "When should a team prefer MIT or Apache-2.0 over GPL or AGPL?",
+      "a": "Teams building proprietary extensions, custom integrations, or commercial multi-studio software typically evaluate permissive MIT (e.g., Workout.cool, Open Wearables, Gymie, fud-ai, GymCoach) or Apache-2.0 (ironm) repositories first. Operators willing to run standard upstream code—or share improvements—can take advantage of high-star AGPL-3.0 and GPL-3.0 projects such as openGym, Easy!Appointments, and GymMane."
+    },
+    {
+      "q": "Is self-hosting a $0 open-source gym tool actually cheaper than paying for SaaS?",
+      "a": "Not always for small clubs. Commercial plans start at $0 (Everfit <=5 clients; PushPress Free with 4.99%+$0.30 CC; RhinoFit qualifying Start Up), $9/mo annual (ABC Trainerize 2 clients), $26/mo (OfferingTree Solo), $57/mo (RhinoFit Standard), and $75/mo (Gymdesk Micro with payments). Factor in server hosting, backups, updates, security patching, and payment-gateway maintenance before concluding self-hosting saves money."
+    },
+    {
+      "q": "Do all 14 surviving OSS repositories show active 2026 maintenance?",
+      "a": "Yes. Zero of the 14 are archived, and all 14 recorded GitHub pushes between December 10 and December 25, 2026—six of them on December 25 alone. Always inspect commit frequency, open issue resolution, and security advisories before putting any repository into production."
+    },
+    {
+      "q": "Does using a clean-SPDX repository satisfy PCI-DSS or injury-liability requirements?",
+      "a": "No. An SPDX license audit covers only machine-readable copyright licensing and activity snapshots. It does not constitute PCI-DSS compliance sign-off, payment security auditing, injury-liability certification, medical advice, clinical rehabilitation guidance, or supplement/drug dosing guidance."
+    }
+  ],
+  "sources": [
+    { "label": "DuarteSantos8/openGym (AGPL-3.0, 27,665 stars)", "url": "https://github.com/DuarteSantos8/openGym" },
+    { "label": "Snouzy/workout-cool (MIT, 8,759 stars)", "url": "https://github.com/Snouzy/workout-cool" },
+    { "label": "alextselegidis/easyappointments (GPL-3.0, 4,566 stars)", "url": "https://github.com/alextselegidis/easyappointments" },
+    { "label": "the-momentum/open-wearables (MIT, 2,930 stars)", "url": "https://github.com/the-momentum/open-wearables" },
+    { "label": "InlitX/GymMane (GPL-3.0, 2,651 stars)", "url": "https://github.com/InlitX/GymMane" },
+    { "label": "endurain-project/endurain (AGPL-3.0, 2,478 stars)", "url": "https://github.com/endurain-project/endurain" },
+    { "label": "dreeveapp/dreeve (AGPL-3.0, 2,264 stars)", "url": "https://github.com/dreeveapp/dreeve" },
+    { "label": "OpenStrap/edge (AGPL-3.0, 1,219 stars)", "url": "https://github.com/OpenStrap/edge" },
+    { "label": "thetahealth/ironm (Apache-2.0, 657 stars)", "url": "https://github.com/thetahealth/ironm" },
+    { "label": "apoorvdarshan/fud-ai (MIT, 616 stars)", "url": "https://github.com/apoorvdarshan/fud-ai" },
+    { "label": "lubusIN/gymie (MIT, 526 stars)", "url": "https://github.com/lubusIN/gymie" },
+    { "label": "Admidio/admidio (GPL-2.0, 492 stars)", "url": "https://github.com/Admidio/admidio" },
+    { "label": "Cawlumm/lyftr (AGPL-3.0, 388 stars)", "url": "https://github.com/Cawlumm/lyftr" },
+    { "label": "gymcoach-app/gymcoach (MIT, 215 stars)", "url": "https://github.com/gymcoach-app/gymcoach" }
+  ]
+}

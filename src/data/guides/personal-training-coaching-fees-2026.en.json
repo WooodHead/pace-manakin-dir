@@ -1,0 +1,620 @@
+{
+  "slug": "personal-training-coaching-fees-2026",
+  "title": "Personal Training & Online Coaching Software Fees (2026)",
+  "subtitle": "Break down TrueCoach, Everfit, PT Distinction, My PT Hub, FitBudd, Superset, Trainerfu, and ABC Trainerize client tiers and app add-ons.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "PaceManakin catalogs publicly visible software prices and open-source licenses for gym and studio budgeting only. Nothing here constitutes medical advice, clinical rehabilitation guidance, supplement or drug dosing, injury-liability certification, or PCI-DSS compliance sign-off. Confirm processing fees and multi-location tiers directly with vendors.",
+  "sections": [
+    {
+      "heading": "2026 Personal Training Software Landscape: Client Caps vs Overages",
+      "paragraphs": [
+        "Personal training and online coaching tools represent the largest category in the PaceManakin directory as of December 25, 2026: 38 products out of 158 total cataloged platforms. Across the entire directory, 19 commercial tools and 3 freemium tools publish verifiable USD pricing (totaling 36 modeled plans), alongside 14 active clean-SPDX open-source repositories totaling 55,426 GitHub stars and 122 quote-only vendors.",
+        "Unlike brick-and-mortar gym systems that group buyers by physical location or door-access hardware, online coaching software almost always bills by active client count. Yet the exact curve of that bill differs sharply across the eight verified vendors covered here: TrueCoach, Everfit, PT Distinction, My PT Hub, FitBudd, Superset, Trainerfu, and ABC Trainerize.",
+        "Some platforms use step-based client bands (such as TrueCoach, Superset, and ABC Trainerize), while others combine low base fees with steep per-extra-client overages (PT Distinction and FitBudd). A third layer—custom branded iOS/Android mobile apps—can add anything from a one-time $95 fee up to $149/mo plus setup, easily doubling or tripling annual software spend for a solo coach."
+      ],
+      "bullets": [
+        "Step-band flat pricing: TrueCoach, Everfit, Superset, Trainerfu, and ABC Trainerize sell fixed client-cap bundles; crossing a cap moves you up to the next published tier.",
+        "Base plus per-extra-client overages: PT Distinction Basic adds $6/extra client above 3 (and Master adds $1.60/extra above 50), while FitBudd Starter adds $4/extra above 2 (and Pro/Branded add $2/extra above 20).",
+        "Custom branded app pricing gap: My PT Hub charges a $95 one-time fee, Trainerfu charges +$75/mo on top of Starter, and FitBudd prices its Branded iOS/Android tier at $149/mo (+$75 setup, or +$70/mo above Pro).",
+        "Multi-coach scaling: My PT Hub lists +$10/mo per extra trainer, while Superset Business starts at $249+/mo per location with unlimited clients and 2 coaches."
+      ]
+    },
+    {
+      "heading": "Master 2026 Rate-Card Comparison (8 Core Coaching Vendors)",
+      "paragraphs": [
+        "The table below summarizes all verified 2026 USD rates published by these eight coaching vendors as of December 25, 2026. Only confirmed plan names, client caps, billing discounts, overage charges, and branded-app add-ons appear here; any unpublished tier limit is noted so you can verify it directly before upgrading.",
+        "Keep billing cycle assumptions front and center when comparing headline numbers. TrueCoach's published figures reflect annual billing (with 1 month free on Starter and 2 months free on Standard), Everfit discounts Pro from $19/mo monthly to $16/mo annual (16% off listed), Trainerfu Starter is quoted monthly at $29/mo, and ABC Trainerize discounts both its 2-client and 1,000+ client tiers for annual billing."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Free Tier",
+          "Entry Paid Rate",
+          "Published Tiers & Overage Rules",
+          "Branded App & Billing Notes"
+        ],
+        "rows": [
+          [
+            "TrueCoach",
+            "No",
+            "$26.34/mo (ann, <=5)",
+            "Billed annually: Starter (<=5 clients) $26.34/mo (1 mo free); Standard (<=20) $57.99/mo (2 mo free); Pro $136.99/mo.",
+            "No separate branded app fee listed; confirm Pro client cap."
+          ],
+          [
+            "Everfit",
+            "Yes (Forever Free <=5)",
+            "$16/mo ann ($19 mo, <=5)",
+            "Forever Free <=5 clients; Pro from $19/mo monthly ($16/mo annual, 16% off) for 5 clients ($3.80/client monthly).",
+            "Higher client tiers not itemized on summary card; confirm directly."
+          ],
+          [
+            "PT Distinction",
+            "No",
+            "$19.90/mo (3 clients)",
+            "Basic $19.90/mo (3 clients + $6/extra); Pro $59.90/mo (25 clients); Master $89.90/mo (50 clients + $1.60/extra).",
+            "Clear per-extra-client overage math on Basic and Master."
+          ],
+          [
+            "My PT Hub",
+            "No",
+            "$25/mo (Starter)",
+            "Starter $25/mo; Premium $59/mo ($29.50 promo); extra trainers +$10/mo.",
+            "Custom branded app: $95 one-time fee; confirm client caps & promo length."
+          ],
+          [
+            "FitBudd",
+            "No",
+            "$15/mo (2 clients)",
+            "Starter $15/mo (2 clients + $4/extra); Pro $79/mo (20 clients + $2/extra); Branded $149/mo (20 + $2/extra).",
+            "Branded iOS/Android tier adds $75 one-time setup fee."
+          ],
+          [
+            "Superset",
+            "No",
+            "$39/mo (<=10 clients)",
+            "Starter $39/mo (<=10 clients); Pro $99/mo (<=25 clients); Business $249+/mo per location (unlimited clients, 2 coaches).",
+            "Per-location unlimited scaling starts at Business."
+          ],
+          [
+            "Trainerfu",
+            "No",
+            "$29/mo (<=10 clients)",
+            "Starter $29/mo billed monthly (up to 10 clients).",
+            "Optional custom-branded mobile app add-on: +$75/mo."
+          ],
+          [
+            "ABC Trainerize",
+            "No",
+            "$9/mo ann ($10 mo, 2 clients)",
+            "2 clients $9/mo ann ($10 mo); 5 clients $23/mo; 100 clients $79/mo; 1,000+ clients $248/mo ann ($275 mo).",
+            "Wide seat ladder; confirm intermediate tiers (10–50 clients)."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Active Roster Breakdown: 2, 5, 10, 20, 25, and 50 Active Clients",
+      "paragraphs": [
+        "Most independent trainers experience several distinct revenue stages: launching with 2 to 5 pilot clients, building a side roster at 10 clients, going full-time at 20 to 25 active clients, and eventually scaling to 50 clients through efficient templates or a second coach. Comparing every vendor across those six exact checkpoints reveals where entry tiers stop being bargains.",
+        "In the table below, figures show the lowest verified base tier (excluding optional custom-branded apps unless noted separately) that accommodates each active client count. Where a vendor's verified public rate card omits an explicit intermediate price or client cap, the cell clearly states that confirmation is required rather than estimating an unpublished number."
+      ],
+      "table": {
+        "headers": [
+          "Vendor (Base, excl. app)",
+          "2 Clients",
+          "5 Clients",
+          "10 Clients",
+          "20 Clients",
+          "25 Clients",
+          "50 Clients"
+        ],
+        "rows": [
+          [
+            "TrueCoach (annual)",
+            "$26.34/mo (Starter)",
+            "$26.34/mo (Starter)",
+            "$57.99/mo (Standard)",
+            "$57.99/mo (Standard)",
+            "$136.99/mo (Pro*)",
+            "$136.99/mo (Pro*)"
+          ],
+          [
+            "Everfit",
+            "$0 Free / $16 ann ($19 mo)",
+            "$0 Free / $16 ann ($19 mo)",
+            "Confirm >5 tier",
+            "Confirm >5 tier",
+            "Confirm >5 tier",
+            "Confirm >5 tier"
+          ],
+          [
+            "PT Distinction (optimal tier)",
+            "$19.90/mo (Basic)",
+            "$31.90/mo (Basic +2)",
+            "$59.90/mo (Pro)",
+            "$59.90/mo (Pro)",
+            "$59.90/mo (Pro)",
+            "$89.90/mo (Master)"
+          ],
+          [
+            "My PT Hub*",
+            "$25/mo Starter",
+            "$25/mo Starter",
+            "$25/mo Starter*",
+            "$25/mo Starter*",
+            "$59/mo Prem.*",
+            "$59/mo Prem.*"
+          ],
+          [
+            "FitBudd (optimal tier, excl. app)",
+            "$15.00/mo (Starter)",
+            "$27.00/mo (Starter +3)",
+            "$47.00/mo (Starter +8)",
+            "$79.00/mo (Pro)",
+            "$89.00/mo (Pro +5)",
+            "$139.00/mo (Pro +30)"
+          ],
+          [
+            "Superset",
+            "$39/mo (Starter)",
+            "$39/mo (Starter)",
+            "$39/mo (Starter)",
+            "$99/mo (Pro)",
+            "$99/mo (Pro)",
+            "$249+/mo (Business)"
+          ],
+          [
+            "Trainerfu (monthly)",
+            "$29/mo (Starter)",
+            "$29/mo (Starter)",
+            "$29/mo (Starter)",
+            "Confirm >10 tier",
+            "Confirm >10 tier",
+            "Confirm >10 tier"
+          ],
+          [
+            "ABC Trainerize (annual anchors)",
+            "$9/mo ($10 mo)",
+            "$23/mo",
+            "Between $23 & $79*",
+            "Between $23 & $79*",
+            "Between $23 & $79*",
+            "Between $23 & $79*"
+          ]
+        ]
+      },
+      "bullets": [
+        "At 2 clients: Everfit Forever Free costs $0/mo, ABC Trainerize costs $9/mo annual ($10/mo monthly), and FitBudd Starter costs $15/mo.",
+        "At 5 clients: Everfit stays $0/mo (or $16/mo annual Pro), ABC Trainerize is $23/mo, TrueCoach Starter is $26.34/mo annual, and FitBudd Starter climbs to $27/mo with 3 overage seats.",
+        "At 10 clients: Trainerfu Starter ($29/mo monthly) and Superset Starter ($39/mo) hit their cap cleanly, while FitBudd Starter rises to $47/mo and PT Distinction Basic ($61.90) is already beaten by PT Distinction Pro ($59.90).",
+        "At 20 to 25 clients: TrueCoach Standard ($57.99/mo annual) covers up to 20 clients; PT Distinction Pro ($59.90/mo) holds flat up to 25 clients, beating Superset Pro ($99/mo) by $39.10/mo and FitBudd Pro at 25 clients ($89/mo) by $29.10/mo.",
+        "At 50 clients: ABC Trainerize's published 100-client band ($79/mo) sets a lower ceiling than PT Distinction Master ($89.90/mo), while FitBudd Pro reaches $139/mo and Superset Business starts at $249+/mo per location (unlimited clients, 2 coaches).",
+        "*Verification note: My PT Hub Starter/Premium client limits, TrueCoach Pro's upper client cap, and ABC Trainerize's intermediate 10/20/25/50 client bands are not itemized in the verified rate-card summary; confirm exact caps directly with each vendor."
+      ]
+    },
+    {
+      "heading": "Per-Extra-Client Overage Math: PT Distinction vs FitBudd",
+      "paragraphs": [
+        "Two vendors in our dataset explicitly charge per-extra-client overages: PT Distinction and FitBudd. Coaches who forget to upgrade when their roster expands can quietly overpay by tens of dollars every month—especially on entry tiers where each extra seat carries a $4 or $6 surcharge.",
+        "On PT Distinction, Basic starts at $19.90/mo for 3 clients plus $6.00 for every additional client. Upgrading to Pro ($59.90/mo, 25 clients) saves money starting at exactly 10 active clients: at 9 clients Basic costs $55.90, while at 10 clients Basic climbs to $61.90—already $2.00/mo above Pro. Above 50 clients, Master ($89.90/mo) charges a much lighter $1.60/extra client ($105.90 at 60 clients, $169.90 at 100 clients).",
+        "On FitBudd, Starter starts at $15.00/mo for 2 clients plus $4.00 per extra client. Upgrading to Pro ($79.00/mo, 20 clients) hits exact parity at 18 active clients ($15 + 16 × $4 = $79.00) and saves money from client 19 onward ($83.00 vs $79.00). Above 20 clients, both Pro ($79/mo) and Branded ($149/mo + $75 setup) add $2.00 per extra client."
+      ],
+      "table": {
+        "headers": [
+          "Active Clients",
+          "PT Distinction Basic ($19.90 + $6*)",
+          "PT Distinction Pro / Master",
+          "FitBudd Starter ($15 + $4*)",
+          "FitBudd Pro ($79 + $2*)",
+          "FitBudd Branded ($149 + $2*, excl. $75 setup)"
+        ],
+        "rows": [
+          [
+            "2 clients",
+            "$19.90/mo",
+            "$59.90 Pro / $89.90 Master",
+            "$15.00/mo",
+            "$79.00/mo",
+            "$149.00/mo"
+          ],
+          [
+            "5 clients",
+            "$31.90/mo",
+            "$59.90 Pro / $89.90 Master",
+            "$27.00/mo",
+            "$79.00/mo",
+            "$149.00/mo"
+          ],
+          [
+            "9 clients",
+            "$55.90/mo",
+            "$59.90 Pro / $89.90 Master",
+            "$43.00/mo",
+            "$79.00/mo",
+            "$149.00/mo"
+          ],
+          [
+            "10 clients (PTD crossover)",
+            "$61.90/mo",
+            "$59.90 Pro (saves $2.00)",
+            "$47.00/mo",
+            "$79.00/mo",
+            "$149.00/mo"
+          ],
+          [
+            "17 clients",
+            "$103.90/mo",
+            "$59.90 Pro",
+            "$75.00/mo",
+            "$79.00/mo",
+            "$149.00/mo"
+          ],
+          [
+            "18 clients (FitBudd parity)",
+            "$109.90/mo",
+            "$59.90 Pro",
+            "$79.00/mo",
+            "$79.00/mo (tie)",
+            "$149.00/mo"
+          ],
+          [
+            "20 clients",
+            "$121.90/mo",
+            "$59.90 Pro",
+            "$87.00/mo",
+            "$79.00/mo (saves $8.00)",
+            "$149.00/mo"
+          ],
+          [
+            "25 clients",
+            "$151.90/mo",
+            "$59.90 Pro",
+            "$107.00/mo",
+            "$89.00/mo",
+            "$159.00/mo"
+          ],
+          [
+            "50 clients",
+            "$301.90/mo",
+            "$89.90 Master",
+            "$207.00/mo",
+            "$139.00/mo",
+            "$209.00/mo"
+          ]
+        ]
+      },
+      "bullets": [
+        "PT Distinction Basic-to-Pro trigger: Always switch off Basic at 10 active clients ($61.90 vs $59.90). Leaving 25 clients on Basic would cost $151.90/mo—$92.00/mo ($1,104/yr) more than Pro.",
+        "FitBudd Starter-to-Pro trigger: Switch from Starter to Pro at 18–19 active clients. Leaving 50 clients on Starter would cost $207/mo vs $139/mo on Pro ($68/mo extra).",
+        "Master vs ABC Trainerize above 50 clients: At 100 clients, PT Distinction Master reaches $169.90/mo ($89.90 + 50 × $1.60), whereas ABC Trainerize lists 100 clients at $79.00/mo—less than half the price on software fee alone."
+      ]
+    },
+    {
+      "heading": "Unit Economics: Effective Cost per Active Client at Full Cap",
+      "paragraphs": [
+        "Because coaching software tiers bundle very different roster sizes, headline prices distort value. Dividing each tier's monthly price by its stated maximum client count reveals what you actually pay per seat once the tier is full.",
+        "Note that operating below capacity raises unit cost proportionally—for example, putting 11 clients on a 25-client tier more than doubles your cost per seat compared with operating at 25 clients. The table below benchmarks full-cap efficiency across every verified plan that publishes an explicit client cap."
+      ],
+      "table": {
+        "headers": [
+          "Vendor & Plan",
+          "Monthly Fee",
+          "Published Client Cap",
+          "Effective $/Client/Mo",
+          "Annual Software Total"
+        ],
+        "rows": [
+          [
+            "ABC Trainerize (1,000+ ann)",
+            "$248.00",
+            "1,000 clients",
+            "$0.25/client",
+            "$2,976.00/yr"
+          ],
+          [
+            "ABC Trainerize (100 clients)",
+            "$79.00",
+            "100 clients",
+            "$0.79/client",
+            "$948.00/yr"
+          ],
+          [
+            "PT Distinction Master",
+            "$89.90",
+            "50 clients",
+            "$1.80/client",
+            "$1,078.80/yr"
+          ],
+          [
+            "PT Distinction Pro",
+            "$59.90",
+            "25 clients",
+            "$2.40/client",
+            "$718.80/yr"
+          ],
+          [
+            "TrueCoach Standard (ann)",
+            "$57.99",
+            "20 clients",
+            "$2.90/client",
+            "$695.88/yr"
+          ],
+          [
+            "Trainerfu Starter (mo)",
+            "$29.00",
+            "10 clients",
+            "$2.90/client",
+            "$348.00/yr"
+          ],
+          [
+            "Everfit Pro (ann / mo)",
+            "$16.00 / $19.00",
+            "5 clients",
+            "$3.20 / $3.80",
+            "$192.00 / $228.00/yr"
+          ],
+          [
+            "Superset Starter",
+            "$39.00",
+            "10 clients",
+            "$3.90/client",
+            "$468.00/yr"
+          ],
+          [
+            "FitBudd Pro",
+            "$79.00",
+            "20 clients",
+            "$3.95/client",
+            "$948.00/yr"
+          ],
+          [
+            "Superset Pro",
+            "$99.00",
+            "25 clients",
+            "$3.96/client",
+            "$1,188.00/yr"
+          ],
+          [
+            "ABC Trainerize (2 / 5 ann)",
+            "$9.00 / $23.00",
+            "2 / 5 clients",
+            "$4.50 / $4.60",
+            "$108.00 / $276.00/yr"
+          ],
+          [
+            "TrueCoach Starter (ann)",
+            "$26.34",
+            "5 clients",
+            "$5.27/client",
+            "$316.08/yr"
+          ],
+          [
+            "PT Distinction Basic",
+            "$19.90",
+            "3 clients",
+            "$6.63/client",
+            "$238.80/yr"
+          ],
+          [
+            "FitBudd Branded (excl. $75 setup)",
+            "$149.00",
+            "20 clients",
+            "$7.45/client",
+            "$1,788.00/yr (+$75)"
+          ],
+          [
+            "FitBudd Starter",
+            "$15.00",
+            "2 clients",
+            "$7.50/client",
+            "$180.00/yr"
+          ],
+          [
+            "Trainerfu Starter + Branded App",
+            "$104.00",
+            "10 clients",
+            "$10.40/client",
+            "$1,248.00/yr"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "White-Label & Custom Branded Mobile App Costs (6–36 Months)",
+      "paragraphs": [
+        "Three of the eight verified coaching platforms publish explicit custom-branded mobile app pricing: My PT Hub, Trainerfu, and FitBudd. Their pricing structures create dramatic cumulative gaps over 12 to 36 months, because one vendor charges a single one-time fee while the other two charge recurring monthly fees.",
+        "My PT Hub lists its custom branded app at $95 one-time (verify whether ongoing app-store developer account fees or updates carry extra charges). Trainerfu adds +$75/mo on top of Starter ($29/mo), turning a $29/mo bill into $104/mo. FitBudd prices Branded iOS/Android at $149/mo (20 clients + $2/extra) plus a $75 setup fee—an incremental app cost of +$70/mo plus $75 setup above FitBudd Pro ($79/mo)."
+      ],
+      "table": {
+        "headers": [
+          "Option (App-Only Delta / Combined Tier+App)",
+          "6 Months",
+          "12 Months",
+          "24 Months",
+          "36 Months"
+        ],
+        "rows": [
+          [
+            "My PT Hub app-only ($95 one-time)",
+            "$95",
+            "$95",
+            "$95",
+            "$95"
+          ],
+          [
+            "Trainerfu app-only (+$75/mo)",
+            "$450",
+            "$900",
+            "$1,800",
+            "$2,700"
+          ],
+          [
+            "FitBudd app-only vs Pro (+$70/mo + $75 setup)",
+            "$495",
+            "$915",
+            "$1,755",
+            "$2,595"
+          ],
+          [
+            "My PT Hub Starter ($25/mo) + $95 app",
+            "$245",
+            "$395",
+            "$695",
+            "$995"
+          ],
+          [
+            "My PT Hub Premium ($59/mo) + $95 app",
+            "$449",
+            "$803",
+            "$1,511",
+            "$2,219"
+          ],
+          [
+            "Trainerfu Starter ($29/mo) + $75/mo app (<=10)",
+            "$624",
+            "$1,248",
+            "$2,496",
+            "$3,744"
+          ],
+          [
+            "FitBudd Branded ($149/mo + $75 setup, <=20)",
+            "$969",
+            "$1,863",
+            "$3,651",
+            "$5,439"
+          ]
+        ]
+      },
+      "bullets": [
+        "Over 12 months (app-only increment): My PT Hub ($95) saves $805 versus Trainerfu ($900) and $820 versus FitBudd's incremental branded premium over Pro ($915).",
+        "Over 36 months (app-only increment): Recurring app fees compound quickly—Trainerfu's add-on totals $2,700 and FitBudd's incremental premium totals $2,595, compared with My PT Hub's $95 one-time fee (confirm maintenance and store-fee terms).",
+        "Compare client caps before picking the cheapest branded app: Trainerfu Starter + App covers up to 10 clients ($10.40/client/mo), whereas FitBudd Branded covers 20 clients before +$2/extra overages ($7.45/client/mo recurring, excl. $75 setup)."
+      ]
+    },
+    {
+      "heading": "Multi-Coach Scaling, Open-Source Notes & Buyer Checklist",
+      "paragraphs": [
+        "Once a personal training business hires a second or third coach, software pricing shifts from individual client caps to staff-seat fees and multi-coach plans. Only a few verified coaching rate cards state explicit team fees upfront—most notably My PT Hub (+$10/mo per extra trainer) and Superset Business ($249+/mo per location with unlimited clients and 2 coaches). Large coaching brands running 100 to 1,000+ clients should also compare ABC Trainerize ($79/mo at 100 clients; $248/mo annual or $275/mo monthly at 1,000+ clients).",
+        "Before choosing any platform, remember that workout tracking and coaching apps are administrative scheduling and programming utilities. They do not supply medical advice, clinical rehabilitation guidance, supplement or drug dosing, injury-liability certification, or PCI-DSS compliance sign-off."
+      ],
+      "table": {
+        "headers": [
+          "Scaling / Team Feature",
+          "Vendor & Plan",
+          "Verified 2026 Price",
+          "Budget Note for Growing Teams"
+        ],
+        "rows": [
+          [
+            "Add extra trainer seats",
+            "My PT Hub (add-on)",
+            "+$10/mo per extra trainer",
+            "3 extra coaches add +$30/mo ($360/yr) above Starter ($25) or Premium ($59)."
+          ],
+          [
+            "Promo upgrade step-up",
+            "My PT Hub Premium",
+            "$59/mo ($29.50 promo)",
+            "Budget at full $59/mo ($708/yr) after any promotional period expires."
+          ],
+          [
+            "Unlimited clients + 2 coaches",
+            "Superset Business",
+            "$249+/mo per location",
+            "Model separate fees for each additional physical studio location."
+          ],
+          [
+            "100-client coaching scale",
+            "ABC Trainerize (100)",
+            "$79/mo",
+            "Just $0.79/client/mo at full 100-client utilization."
+          ],
+          [
+            "1,000+ client enterprise roster",
+            "ABC Trainerize (1,000+)",
+            "$248/mo ann ($275 mo)",
+            "Saves $324/yr on annual billing ($2,976/yr vs $3,300/yr)."
+          ],
+          [
+            "50+ clients with overage",
+            "PT Distinction Master",
+            "$89.90 + $1.60/extra",
+            "60 clients = $105.90/mo; 100 clients = $169.90/mo."
+          ]
+        ]
+      },
+      "bullets": [
+        "Verify paused/inactive client billing: Ask whether archived or vacation-paused clients still count toward your active seat cap.",
+        "Ask about app-store developer accounts: Apple and Google account ownership, review timelines, and ongoing update costs are separate from vendor software quotes.",
+        "Confirm promo renewal dates: Note when introductory discounts (such as My PT Hub's $29.50 Premium promo) revert to full standard rates.",
+        "Check open-source workout tools if self-hosting: PaceManakin tracks 14 clean-SPDX active repositories (55,426 combined stars, 0 archived) such as Workout.cool (MIT, 8,759 stars) and GymCoach (MIT, 215 stars)—free of license fees, though hosting and maintenance still apply.",
+        "Separate liability and payment compliance: Maintain appropriate business insurance and verify payment-processor PCI-DSS responsibilities directly with your merchant provider."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which personal training software offers the lowest starting cost for 2 to 5 active clients?",
+      "a": "Everfit offers a Forever Free plan for up to 5 clients at $0/mo (with Pro at $16/mo annual or $19/mo monthly). Among paid-only plans, ABC Trainerize starts at $9/mo annual ($10/mo monthly) for 2 clients and $23/mo for 5 clients, while FitBudd Starter is $15/mo for 2 clients ($27/mo at 5 clients) and TrueCoach Starter is $26.34/mo annual for up to 5 clients."
+    },
+    {
+      "q": "When should a coach upgrade from PT Distinction Basic to Pro?",
+      "a": "Upgrade at 10 active clients. PT Distinction Basic charges $19.90/mo for 3 clients plus $6.00 for each extra client: at 9 clients Basic costs $55.90/mo, but at 10 clients it reaches $61.90/mo—already $2.00/mo more than Pro ($59.90/mo, which covers up to 25 clients)."
+    },
+    {
+      "q": "At what client count does FitBudd Starter cost the same as FitBudd Pro?",
+      "a": "Exact parity happens at 18 active clients. FitBudd Starter charges $15/mo for 2 clients plus $4.00 per extra client, so 18 clients equals $15 + (16 × $4) = $79.00/mo—the exact price of FitBudd Pro (which includes 20 clients and charges $2.00 per extra client above 20)."
+    },
+    {
+      "q": "How do My PT Hub, Trainerfu, and FitBudd compare on custom branded mobile app fees over 12 and 24 months?",
+      "a": "For the app add-on alone, My PT Hub charges $95 one-time ($95 at both 12 and 24 months). Trainerfu charges +$75/mo ($900 at 12 months, $1,800 at 24 months). FitBudd Branded is $149/mo plus $75 setup—an incremental +$70/mo + $75 setup above Pro ($915 at 12 months, $1,755 at 24 months)."
+    },
+    {
+      "q": "Which coaching platform is cheapest per client at 50 to 100 active clients?",
+      "a": "Among verified published rate cards, ABC Trainerize lists 100 clients at $79/mo ($0.79/client/mo at full cap). PT Distinction Master covers 50 clients at $89.90/mo ($1.80/client/mo), rising to $169.90/mo at 100 clients ($1.60 per extra client above 50). FitBudd Pro reaches $139/mo at 50 clients ($79 + 30 × $2)."
+    },
+    {
+      "q": "Which platforms publish explicit multi-coach pricing on their 2026 rate cards?",
+      "a": "My PT Hub lists +$10/mo per extra trainer on top of its Starter ($25/mo) or Premium ($59/mo) tiers. Superset Business lists $249+/mo per location including unlimited clients and 2 coaches. Confirm additional-coach pricing directly with all other vendors."
+    },
+    {
+      "q": "Do these published prices include payment-processing fees or app-store fees?",
+      "a": "No. Software subscription prices generally exclude client credit-card processing fees, merchant chargeback fees, and independent app-store developer fees where applicable. Always confirm total transaction costs and PCI-DSS responsibilities directly with each vendor and payment processor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "TrueCoach Official Pricing",
+      "url": "https://truecoach.co/pricing/"
+    },
+    {
+      "label": "Everfit Official Pricing",
+      "url": "https://everfit.io/pricing/"
+    },
+    {
+      "label": "PT Distinction Official Pricing",
+      "url": "https://www.ptdistinction.com/pricing"
+    },
+    {
+      "label": "My PT Hub Official Pricing",
+      "url": "https://www.mypthub.net/pricing/"
+    },
+    {
+      "label": "FitBudd Official Pricing",
+      "url": "https://www.fitbudd.com/pricing"
+    },
+    {
+      "label": "Superset Official Pricing",
+      "url": "https://www.supersetapp.com/pricing"
+    },
+    {
+      "label": "Trainerfu Official Pricing",
+      "url": "https://www.trainerfu.com/pricing.html"
+    },
+    {
+      "label": "ABC Trainerize Official Pricing",
+      "url": "https://www.trainerize.com/pricing/"
+    }
+  ]
+}

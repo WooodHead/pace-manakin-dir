@@ -1,0 +1,950 @@
+{
+  "gymmaster": {
+    "logo": "/media/items/logos/gymmaster.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gymmaster.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rhinofit": {
+    "logo": "/media/items/logos/rhinofit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rhinofit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pushpress": {
+    "logo": "/media/items/logos/pushpress.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pushpress.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gymdesk": {
+    "logo": "/media/items/logos/gymdesk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gymdesk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "glofox": {
+    "logo": "/media/items/logos/glofox.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/glofox.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wellnessliving": {
+    "logo": "/media/items/logos/wellnessliving.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wellnessliving.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "exercise-com": {
+    "logo": "/media/items/logos/exercise-com.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/exercise-com.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pike13": {
+    "logo": "/media/items/logos/pike13.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/pike13.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mindbody": {
+    "logo": "/media/items/logos/mindbody.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mindbody.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "abc-ignite": {
+    "logo": "/media/items/logos/abc-ignite.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/abc-ignite.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "virtuagym": {
+    "logo": "/media/items/logos/virtuagym.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/virtuagym.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "magicline": {
+    "logo": "/media/items/logos/magicline.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/magicline.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "perfectgym": {
+    "logo": "/media/items/logos/perfectgym.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/perfectgym.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "egym": {
+    "logo": "/media/items/logos/egym.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/egym.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "club-os": {
+    "logo": "/media/items/logos/club-os.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/club-os.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ezfacility": {
+    "logo": "/media/items/logos/ezfacility.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ezfacility.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wodboard": {
+    "logo": "/media/items/logos/wodboard.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wodboard.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jonas-fitness": {
+    "logo": "/media/items/logos/jonas-fitness.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jonas-fitness.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gym-catch": {
+    "logo": "/media/items/logos/gym-catch.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gym-catch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sugarwod": {
+    "logo": "/media/items/logos/sugarwod.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sugarwod.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "btwb": {
+    "logo": "/media/items/logos/btwb.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/btwb.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wodhopper": {
+    "logo": "/media/items/logos/wodhopper.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/wodhopper.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "triib": {
+    "logo": "/media/items/logos/triib.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/triib.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "boxmagic": {
+    "logo": "/media/items/logos/boxmagic.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/boxmagic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "crosshero": {
+    "logo": "/media/items/logos/crosshero.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/crosshero.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "resamania": {
+    "logo": "/media/items/logos/resamania.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/resamania.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "xplor-recreation": {
+    "logo": "/media/items/logos/xplor-recreation.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/xplor-recreation.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gymie-oss": {
+    "logo": "/media/items/logos/gymie-oss.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/gymie-oss.jpg",
+    "previewSource": "github-og"
+  },
+  "gym-flow": {
+    "logo": "/media/items/logos/gym-flow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gym-flow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clubworx": {
+    "logo": "/media/items/logos/clubworx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clubworx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "admidio-oss": {
+    "logo": "/media/items/logos/admidio-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/admidio-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teamup": {
+    "logo": "/media/items/logos/teamup.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teamup.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "momence": {
+    "logo": "/media/items/logos/momence.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/momence.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "arketa": {
+    "logo": "/media/items/logos/arketa.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/arketa.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "offeringtree": {
+    "logo": "/media/items/logos/offeringtree.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/offeringtree.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "heymarvelous": {
+    "logo": "/media/items/logos/heymarvelous.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/heymarvelous.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fitdegree": {
+    "logo": "/media/items/logos/fitdegree.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fitdegree.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "punchpass": {
+    "logo": "/media/items/logos/punchpass.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/punchpass.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bsport": {
+    "logo": "/media/items/logos/bsport.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bsport.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fitli": {
+    "logo": "/media/items/logos/fitli.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/fitli.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "acuity-scheduling": {
+    "logo": "/media/items/logos/acuity-scheduling.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/acuity-scheduling.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "legitfit": {
+    "logo": "/media/items/logos/legitfit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/legitfit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vagaro": {
+    "logo": "/media/items/logos/vagaro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vagaro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bookwhen": {
+    "logo": "/media/items/logos/bookwhen.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bookwhen.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mariana-tek": {
+    "logo": "/media/items/logos/mariana-tek.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mariana-tek.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zingfit": {
+    "logo": "/media/items/logos/zingfit.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/zingfit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "namastream": {
+    "logo": "/media/items/logos/namastream.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/namastream.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "walla-software": {
+    "logo": "/media/items/logos/walla-software.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/walla-software.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ribbon-studio": {
+    "logo": "/media/items/logos/ribbon-studio.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/ribbon-studio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "eversports": {
+    "logo": "/media/items/logos/eversports.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/eversports.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hapana": {
+    "logo": "/media/items/logos/hapana.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hapana.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fitogram": {
+    "logo": "/media/items/logos/fitogram.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fitogram.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fitgrid": {
+    "logo": "/media/items/logos/fitgrid.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fitgrid.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vibefam": {
+    "logo": "/media/items/logos/vibefam.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vibefam.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "omella": {
+    "logo": "/media/items/logos/omella.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/omella.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "simplybook": {
+    "logo": "/media/items/logos/simplybook.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/simplybook.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sparkmembership": {
+    "logo": "/media/items/logos/sparkmembership.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sparkmembership.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easyappointments": {
+    "logo": "/media/items/logos/easyappointments.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easyappointments.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "calendly-fitness": {
+    "logo": "/media/items/logos/calendly-fitness.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/calendly-fitness.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mystudio": {
+    "logo": "/media/items/logos/mystudio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mystudio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-appointments": {
+    "logo": "/media/items/logos/square-appointments.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-appointments.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "maonrails": {
+    "logo": "/media/items/logos/maonrails.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/maonrails.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dojoexpert": {
+    "logo": "/media/items/logos/dojoexpert.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dojoexpert.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kicksite": {
+    "logo": "/media/items/logos/kicksite.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/kicksite.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "martial-atlas": {
+    "logo": "/media/items/logos/martial-atlas.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/martial-atlas.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "martial-arts-on-rails": {
+    "logo": "/media/items/logos/martial-arts-on-rails.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/martial-arts-on-rails.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "perfectmind": {
+    "logo": "/media/items/logos/perfectmind.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/perfectmind.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "asf-payment": {
+    "logo": "/media/items/logos/asf-payment.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/asf-payment.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "member-solutions": {
+    "logo": "/media/items/logos/member-solutions.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/member-solutions.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jiu-jitsu-x": {
+    "logo": "/media/items/logos/jiu-jitsu-x.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jiu-jitsu-x.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rainmaker-ma": {
+    "logo": "/media/items/logos/rainmaker-ma.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rainmaker-ma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kick-planner": {
+    "logo": "/media/items/logos/kick-planner.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kick-planner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clubspark": {
+    "logo": "/media/items/logos/clubspark.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clubspark.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "iclasspro": {
+    "logo": "/media/items/logos/iclasspro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/iclasspro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jackrabbit-class": {
+    "logo": "/media/items/logos/jackrabbit-class.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jackrabbit-class.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "classmanager": {
+    "logo": "/media/items/logos/classmanager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/classmanager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "akada-dance": {
+    "logo": "/media/items/logos/akada-dance.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/akada-dance.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "studio-director": {
+    "logo": "/media/items/logos/studio-director.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/studio-director.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "enrollsy": {
+    "logo": "/media/items/logos/enrollsy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/enrollsy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "uplifter": {
+    "logo": "/media/items/logos/uplifter.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/uplifter.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teamreach": {
+    "logo": "/media/items/logos/teamreach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teamreach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "karate-admin": {
+    "logo": "/media/items/logos/karate-admin.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/karate-admin.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leagueapps": {
+    "logo": "/media/items/logos/leagueapps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leagueapps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "courtreserve": {
+    "logo": "/media/items/logos/courtreserve.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/courtreserve.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "podplay": {
+    "logo": "/media/items/logos/podplay.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/podplay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "upper-hand": {
+    "logo": "/media/items/logos/upper-hand.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/upper-hand.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trainerize": {
+    "logo": "/media/items/logos/trainerize.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/trainerize.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "truecoach": {
+    "logo": "/media/items/logos/truecoach.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/truecoach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ptdistinction": {
+    "logo": "/media/items/logos/ptdistinction.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ptdistinction.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "everfit": {
+    "logo": "/media/items/logos/everfit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/everfit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trainerfu": {
+    "logo": "/media/items/logos/trainerfu.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trainerfu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fitbudd": {
+    "logo": "/media/items/logos/fitbudd.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fitbudd.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mypthub": {
+    "logo": "/media/items/logos/mypthub.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mypthub.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "superset": {
+    "logo": "/media/items/logos/superset.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/superset.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kahunas": {
+    "logo": "/media/items/logos/kahunas.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kahunas.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trainheroic": {
+    "logo": "/media/items/logos/trainheroic.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/trainheroic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "bridgeathletic": {
+    "logo": "/media/items/logos/bridgeathletic.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bridgeathletic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "coachrx": {
+    "logo": "/media/items/logos/coachrx.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/coachrx.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "teambuildr": {
+    "logo": "/media/items/logos/teambuildr.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/teambuildr.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quickcoach": {
+    "logo": "/media/items/logos/quickcoach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quickcoach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trainer-plus": {
+    "logo": "/media/items/logos/trainer-plus.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/trainer-plus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hevy-coach": {
+    "logo": "/media/items/logos/hevy-coach.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hevy-coach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fitr-training": {
+    "logo": "/media/items/logos/fitr-training.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fitr-training.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "coachnow": {
+    "logo": "/media/items/logos/coachnow.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/coachnow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hubfit": {
+    "logo": "/media/items/logos/hubfit.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hubfit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ptenhance": {
+    "logo": "/media/items/logos/ptenhance.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ptenhance.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fitsw": {
+    "logo": "/media/items/logos/fitsw.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fitsw.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "future-fit": {
+    "logo": "/media/items/logos/future-fit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/future-fit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "harbiz": {
+    "logo": "/media/items/logos/harbiz.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/harbiz.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fiton-b2b": {
+    "logo": "/media/items/logos/fiton-b2b.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fiton-b2b.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trufit-coach": {
+    "logo": "/media/items/logos/trufit-coach.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/trufit-coach.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "strong-app": {
+    "logo": "/media/items/logos/strong-app.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/strong-app.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "trainingpeaks": {
+    "logo": "/media/items/logos/trainingpeaks.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/trainingpeaks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "final-surge": {
+    "logo": "/media/items/logos/final-surge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/final-surge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mypthub-pro": {
+    "logo": "/media/items/logos/mypthub-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mypthub-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "opengym-oss": {
+    "logo": "/media/items/logos/opengym-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/opengym-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "workout-cool": {
+    "logo": "/media/items/logos/workout-cool.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/workout-cool.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gymmane-oss": {
+    "logo": "/media/items/logos/gymmane-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gymmane-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "endurain-oss": {
+    "logo": "/media/items/logos/endurain-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/endurain-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dreeve-oss": {
+    "logo": "/media/items/logos/dreeve-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dreeve-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ironm-oss": {
+    "logo": "/media/items/logos/ironm-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ironm-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lyftr-oss": {
+    "logo": "/media/items/logos/lyftr-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lyftr-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fud-ai-oss": {
+    "logo": "/media/items/logos/fud-ai-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fud-ai-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kisi": {
+    "logo": "/media/items/logos/kisi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kisi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gymcoach-oss": {
+    "logo": "/media/items/logos/gymcoach-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gymcoach-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "brivo": {
+    "logo": "/media/items/logos/brivo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/brivo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "openpath": {
+    "logo": "/media/items/logos/openpath.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/openpath.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "salto-ks": {
+    "logo": "/media/items/logos/salto-ks.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/salto-ks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "genea": {
+    "logo": "/media/items/logos/genea.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/genea.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nexudus": {
+    "logo": "/media/items/logos/nexudus.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nexudus.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "unifi-access": {
+    "logo": "/media/items/logos/unifi-access.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/unifi-access.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gantner": {
+    "logo": "/media/items/logos/gantner.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gantner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "iron-ledger": {
+    "logo": "/media/items/logos/iron-ledger.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/iron-ledger.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gocardless-gym": {
+    "logo": "/media/items/logos/gocardless-gym.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gocardless-gym.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "recurly-gym": {
+    "logo": "/media/items/logos/recurly-gym.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/recurly-gym.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chargebee-gym": {
+    "logo": "/media/items/logos/chargebee-gym.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/chargebee-gym.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paystack-gym": {
+    "logo": "/media/items/logos/paystack-gym.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/paystack-gym.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "gympass-wellhub": {
+    "logo": "/media/items/logos/gympass-wellhub.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/gympass-wellhub.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "myzone": {
+    "logo": "/media/items/logos/myzone.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/myzone.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "square-pos-gym": {
+    "logo": "/media/items/logos/square-pos-gym.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/square-pos-gym.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "inbody": {
+    "logo": "/media/items/logos/inbody.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/inbody.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "fit3d": {
+    "logo": "/media/items/logos/fit3d.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fit3d.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "polar-club": {
+    "logo": "/media/items/logos/polar-club.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/polar-club.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "styku": {
+    "logo": "/media/items/logos/styku.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/styku.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dexafit": {
+    "logo": "/media/items/logos/dexafit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dexafit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "garmin-health": {
+    "logo": "/media/items/logos/garmin-health.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/garmin-health.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "oura-teams": {
+    "logo": "/media/items/logos/oura-teams.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/oura-teams.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sahha-ai": {
+    "logo": "/media/items/logos/sahha-ai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/sahha-ai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "terra-api": {
+    "logo": "/media/items/logos/terra-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/terra-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rook-api": {
+    "logo": "/media/items/logos/rook-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rook-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vital-api": {
+    "logo": "/media/items/logos/vital-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vital-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "thryve-api": {
+    "logo": "/media/items/logos/thryve-api.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/thryve-api.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waiverforever": {
+    "logo": "/media/items/logos/waiverforever.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/waiverforever.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartwaiver": {
+    "logo": "/media/items/logos/smartwaiver.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/smartwaiver.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "otter-waiver": {
+    "logo": "/media/items/logos/otter-waiver.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/otter-waiver.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "waiverelectronic": {
+    "logo": "/media/items/logos/waiverelectronic.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/waiverelectronic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "open-wearables": {
+    "logo": "/media/items/logos/open-wearables.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/open-wearables.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "openstrap-oss": {
+    "logo": "/media/items/logos/openstrap-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/openstrap-oss.jpg",
+    "previewSource": "live-screenshot"
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "slug": "gym-and-studio-software-pricing-2026",
+  "title": "2026 Gym & Studio Management Software Pricing Guide",
+  "subtitle": "Compare Gymdesk, PushPress, GymMaster, RhinoFit, WellnessLiving, Pike13, and fitDEGREE across 1–5 locations and member tiers.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "PaceManakin catalogs publicly visible software prices and open-source licenses for gym and studio budgeting only. Nothing here constitutes medical advice, clinical rehabilitation guidance, supplement or drug dosing, injury-liability certification, or PCI-DSS compliance sign-off. Confirm processing fees and multi-location tiers directly with vendors.",
+  "sections": [
+    {
+      "heading": "2026 Market Overview: How Gym & Studio Vendors Price Software",
+      "paragraphs": [
+        "Budgeting for gym or fitness studio software in 2026 starts with sorting out who publishes real rates and who hides fees behind a sales call. Across the 158 products cataloged by PaceManakin as of December 25, 2026, only 19 commercial tools and 3 freemium tools publish verifiable USD rate cards—alongside 14 active clean-SPDX open-source repositories totaling 55,426 GitHub stars and 122 quote-only vendors.",
+        "By category, the catalog spans 31 gym-membership platforms, 28 boutique-studio tools, 27 martial-arts systems, 38 personal-training apps, and 34 access-billing vendors. In total, the 22 priced vendors represent 36 modeled plans in the PaceManakin budget calculator.",
+        "For single-site and regional club operators, seven published rate cards anchor the core comparison: Gymdesk, PushPress, GymMaster, RhinoFit, WellnessLiving, Pike13, and fitDEGREE. Reading their headline prices side by side is rarely enough on its own. True annual spend depends on four variables: member-count band, number of physical locations, payment-processing spreads, and annual versus monthly billing commitments."
+      ],
+      "bullets": [
+        "Flat-tier pricing (flat_tier): Five of the seven core vendors—Gymdesk, PushPress, RhinoFit, WellnessLiving, and Pike13—publish flat monthly tiers without a published per-extra-location formula on their public rate card.",
+        "Per-location pricing (per_location): GymMaster multiplies its member-banded tier fee directly by each physical site, keeping pricing predictable for independent clubs of similar size.",
+        "Base plus extra location (base_plus_location): fitDEGREE charges $250/mo for the first location and $150/mo for each additional site, lowering incremental per-site cost as a brand expands.",
+        "Embedded processing trade-offs: PushPress discounts software down to $0/mo in exchange for a 4.99% + $0.30 card fee, while Gymdesk discounts software fees by $25 to $40/mo when using Gymdesk Payments."
+      ]
+    },
+    {
+      "heading": "Master 2026 Rate-Card Comparison (7 Core Vendors)",
+      "paragraphs": [
+        "The summary table below lists only publicly visible 2026 USD rates verified directly against each vendor's official pricing page. Where a vendor publishes an annual discount or promotional intro rate alongside its standard monthly rate, both figures are included so you can evaluate real cash-flow impact before signing a contract.",
+        "Note that several vendors publish tier names and prices without listing explicit member caps for every tier on their summary card—for instance, WellnessLiving distinguishes Starter by a 1-staff cap rather than a member count, and Pike13 lists Essential, Advanced, and a higher tier with annual savings figures. Always confirm exact member, staff, and site thresholds with the vendor before locking in an annual term."
+      ],
+      "table": {
+        "headers": [
+          "Vendor",
+          "Model",
+          "Free Tier",
+          "Entry Paid Tier",
+          "All Verified 2026 Rate-Card Tiers & Notes"
+        ],
+        "rows": [
+          [
+            "Gymdesk",
+            "Commercial (flat_tier)",
+            "No",
+            "$75/mo (with Payments) / $100/mo (without)",
+            "Micro (<=50): $75/$100; Small (51–100): $100/$125; Medium (101–150): $150/$175; Large: $200/$240 (with vs without Gymdesk Payments)."
+          ],
+          [
+            "PushPress",
+            "Freemium (flat_tier)",
+            "Yes ($0/mo)",
+            "$159/mo (Pro)",
+            "Free: $0/mo (4.99% + $0.30 CC); Pro: $159/mo (2.89% + $0.30 CC); Max: $229/mo (2.75% + $0.30 CC)."
+          ],
+          [
+            "GymMaster",
+            "Commercial (per_location)",
+            "No",
+            "$89/mo per site",
+            "Basic (<=100 members): $89/mo per site; Advanced (<=400 members): $129/mo per site; Professional (<=1,300 members): $209/mo per site."
+          ],
+          [
+            "RhinoFit",
+            "Freemium (flat_tier)",
+            "Yes ($0/mo qualifying)",
+            "$57/mo (Standard)",
+            "Start Up: $0/mo (qualifying small operations); Standard: $57/mo; higher tiers listed at $99/mo and $149/mo."
+          ],
+          [
+            "WellnessLiving",
+            "Commercial (flat_tier)",
+            "No",
+            "$62.10/mo annual ($69/mo monthly)",
+            "Starter: $69/mo monthly (10% off annual = $62.10/mo, 1 staff); Business: $199/mo; BusinessPro: $349/mo (white-label app)."
+          ],
+          [
+            "Pike13",
+            "Commercial (flat_tier)",
+            "No",
+            "$139/mo annual ($159/mo monthly)",
+            "Essential: $139/mo annual ($159/mo mo, saves $240/yr); Advanced: $195/mo annual ($225/mo mo, saves $360/yr); higher tier: $249/mo annual (saves $444/yr)."
+          ],
+          [
+            "fitDEGREE",
+            "Commercial (base_plus_location)",
+            "No",
+            "$250/mo first site ($150/mo new studio yr 1)",
+            "$250/mo first location + $150/mo each extra location; new studios $150/mo for first 12 months; Branded App add-on +$150/mo."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Single-Site Member-Count Bands: 50, 100, 150, and 400 Members",
+      "paragraphs": [
+        "Most independent gyms and boutique studios begin at one physical location and grow steadily from a 50-member garage or personal-training studio past 100, 150, and eventually 400 active members. Because Gymdesk and GymMaster tie their public price bands directly to headcount, crossing a single member threshold can trigger an immediate monthly step-up.",
+        "For vendors whose public rate cards do not list strict member caps (PushPress, RhinoFit, WellnessLiving, Pike13, and fitDEGREE), the table below displays the verified tier rates you should compare at each club size while keeping each tier's stated caveat visible. That prevents comparing an entry tier with a 1-staff cap against a full-team tier without noting the constraint."
+      ],
+      "table": {
+        "headers": [
+          "Vendor / Option",
+          "50 Members",
+          "100 Members",
+          "150 Members",
+          "400 Members"
+        ],
+        "rows": [
+          [
+            "Gymdesk (with Payments)",
+            "$75/mo (Micro <=50)",
+            "$100/mo (Small 51–100)",
+            "$150/mo (Medium 101–150)",
+            "$200/mo (Large; confirm cap)"
+          ],
+          [
+            "Gymdesk (without Payments)",
+            "$100/mo (Micro <=50)",
+            "$125/mo (Small 51–100)",
+            "$175/mo (Medium 101–150)",
+            "$240/mo (Large; confirm cap)"
+          ],
+          [
+            "PushPress (base software, excl. CC)",
+            "$0 Free / $159 Pro",
+            "$0 Free / $159 Pro",
+            "$159 Pro / $229 Max",
+            "$159 Pro / $229 Max"
+          ],
+          [
+            "GymMaster (1 site)",
+            "$89/mo (Basic <=100)",
+            "$89/mo (Basic <=100)",
+            "$129/mo (Advanced <=400)",
+            "$129/mo (Advanced <=400)"
+          ],
+          [
+            "RhinoFit (listed bands*)",
+            "$0 Start Up (if qualifying) / $57 Std",
+            "$57 Std (or $99/$149 tier)",
+            "$57 Std / $99 / $149 (confirm cap)",
+            "$99 / $149 (confirm cap)"
+          ],
+          [
+            "WellnessLiving (listed bands*)",
+            "$62.10 ann / $69 mo (Starter, 1 staff)",
+            "$62.10 ann (1 staff) or $199 Bus.",
+            "$199 Bus. / $349 BusPro",
+            "$199 Bus. / $349 BusPro"
+          ],
+          [
+            "Pike13 (annual / monthly*)",
+            "$139 ann / $159 mo (Essential)",
+            "$139 ann / $159 mo (Essential)",
+            "$139 Ess. or $195 Adv. ann",
+            "$195 Adv. or $249 higher ann"
+          ],
+          [
+            "fitDEGREE (excl. Branded App)",
+            "$250/mo ($150/mo new yr 1)",
+            "$250/mo ($150/mo new yr 1)",
+            "$250/mo ($150/mo new yr 1)",
+            "$250/mo ($150/mo new yr 1)"
+          ]
+        ]
+      },
+      "bullets": [
+        "At 50 members: Qualifying small operations can start at $0/mo on RhinoFit Start Up or PushPress Free (watch processing fees above $7,571/mo). Among paid flat tiers, WellnessLiving Starter ($62.10/mo annual, 1 staff), Gymdesk Micro with Payments ($75/mo), and GymMaster Basic ($89/mo) form the lowest-cost cluster.",
+        "At 100 members: GymMaster Basic remains at $89/mo, right at its <=100 member ceiling—making it $11/mo cheaper than Gymdesk Small with Payments ($100/mo) and $36/mo cheaper than Gymdesk Small without Payments ($125/mo).",
+        "At 150 members: Crossing 100 members moves GymMaster from $89 to $129/mo (+$40/mo) and Gymdesk from $100 to $150/mo with Payments (+$50/mo), or $125 to $175/mo without Payments (+$50/mo). GymMaster Advanced ($129/mo) retains room up to 400 members without another jump.",
+        "At 400 members: GymMaster Advanced stays at $129/mo, while Gymdesk Large reaches $200/mo with Payments or $240/mo without (confirm Large tier upper cap). PushPress Pro ($159/mo) and Max ($229/mo) must always be evaluated together with total card volume.",
+        "*Asterisk note: RhinoFit, WellnessLiving, Pike13, and PushPress do not publish explicit member-count ceilings on the verified rate-card summary; confirm member limits directly before buying."
+      ]
+    },
+    {
+      "heading": "Multi-Location Scaling: 1, 2, 3, and 5 Sites Compared",
+      "paragraphs": [
+        "Opening a second, third, or fifth gym changes which billing model wins. A vendor that looks expensive for a single boutique studio can become economical at three to five sites if additional locations cost less than the first site. Conversely, linear per-location pricing stays easy to forecast across franchisees or autonomous clubs, but total monthly spend climbs proportionally with every door you open.",
+        "Among the seven core vendors, only GymMaster and fitDEGREE publish explicit multi-location formulas on their public rate cards. GymMaster bills every site at its full member-band rate (`per_location`). fitDEGREE bills $250/mo for the first location and $150/mo for every extra location (`base_plus_location`), with an optional +$150/mo Branded App fee listed separately (confirm whether the Branded App add-on applies once per brand or per site)."
+      ],
+      "table": {
+        "headers": [
+          "Vendor & Tier (Formula)",
+          "1 Site",
+          "2 Sites",
+          "3 Sites",
+          "5 Sites",
+          "Annualized at 5 Sites"
+        ],
+        "rows": [
+          [
+            "GymMaster Basic (<=100/site, per_location)",
+            "$89/mo",
+            "$178/mo",
+            "$267/mo",
+            "$445/mo",
+            "$5,340/yr"
+          ],
+          [
+            "GymMaster Advanced (<=400/site, per_location)",
+            "$129/mo",
+            "$258/mo",
+            "$387/mo",
+            "$645/mo",
+            "$7,740/yr"
+          ],
+          [
+            "GymMaster Professional (<=1,300/site, per_location)",
+            "$209/mo",
+            "$418/mo",
+            "$627/mo",
+            "$1,045/mo",
+            "$12,540/yr"
+          ],
+          [
+            "fitDEGREE Standard ($250 + $150/extra)",
+            "$250/mo",
+            "$400/mo",
+            "$550/mo",
+            "$850/mo",
+            "$10,200/yr"
+          ],
+          [
+            "fitDEGREE + Branded App (+$150/mo*)",
+            "$400/mo",
+            "$550/mo",
+            "$700/mo",
+            "$1,000/mo",
+            "$12,000/yr"
+          ],
+          [
+            "fitDEGREE New-Studio Promo Base ($150 + $150/extra*)",
+            "$150/mo",
+            "$300/mo",
+            "$450/mo",
+            "$750/mo",
+            "$9,000/yr (yr 1)"
+          ],
+          [
+            "Gymdesk / PushPress / RhinoFit / WellnessLiving / Pike13",
+            "See Table 2",
+            "Confirm quote",
+            "Confirm quote",
+            "Confirm quote",
+            "Custom multi-site quote"
+          ]
+        ]
+      },
+      "bullets": [
+        "GymMaster Advanced vs fitDEGREE Standard across sites: At 1 site, GymMaster Advanced ($129/mo) saves $121/mo versus fitDEGREE ($250/mo). By 5 sites, GymMaster Advanced reaches $645/mo ($7,740/yr) compared with fitDEGREE's $850/mo ($10,200/yr)—a $205/mo ($2,460/yr) gap if every location stays at or under 400 members.",
+        "GymMaster Professional vs fitDEGREE Standard: Once sites pass 400 members and require Professional ($209/mo per site), fitDEGREE overtakes GymMaster on pure base software cost starting at 2 sites ($400 vs $418/mo) and saves $195/mo ($2,340/yr) at 5 sites ($850 vs $1,045/mo).",
+        "Five flat_tier vendors (Gymdesk, PushPress, RhinoFit, WellnessLiving, Pike13): None of their verified public rate cards specify an extra-location discount formula. Budget conservatively by assuming you may need separate per-site subscriptions until you receive a written multi-location quote.",
+        "*Assumptions note: The fitDEGREE + Branded App row assumes +$150/mo applies once per brand, and the New-Studio row illustrates a $150 first-site promo for 12 months plus $150 per extra site. Confirm both rules with fitDEGREE directly."
+      ]
+    },
+    {
+      "heading": "PushPress Processing Breakeven: Free vs Pro vs Max",
+      "paragraphs": [
+        "PushPress looks free at first glance, yet software fees and credit-card processing fees share the same monthly bill. On Free ($0/mo), credit-card processing is 4.99% + $0.30 per transaction. On Pro ($159/mo), processing drops to 2.89% + $0.30 per transaction. On Max ($229/mo), processing drops further to 2.75% + $0.30 per transaction.",
+        "Because the fixed $0.30 fee per transaction is identical on all three tiers, it cancels out cleanly when comparing monthly break-even volumes at the same transaction count. The Free-to-Pro rate spread is 4.99% minus 2.89%, which equals 2.10% (0.0210). Dividing the $159 monthly Pro fee by 0.0210 yields an exact break-even volume of $7,571.43 per month (rounded to $7,571/mo, or $90,857/yr).",
+        "Applying the same formula to Pro versus Max: the software fee increases by $70/mo ($229 minus $159), while the percentage rate narrows by 0.14% (2.89% minus 2.75%). Dividing $70 by 0.0014 places the Pro-to-Max break-even volume at exactly $50,000 per month ($600,000/yr). Free versus Max crosses at $229 divided by 0.0224, or $10,223.21/mo."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Card Volume",
+          "Free ($0 + 4.99%)*",
+          "Pro ($159 + 2.89%)*",
+          "Max ($229 + 2.75%)*",
+          "Cheapest PushPress Tier",
+          "Savings vs Free"
+        ],
+        "rows": [
+          [
+            "$0 / mo",
+            "$0.00",
+            "$159.00",
+            "$229.00",
+            "Free",
+            "$0.00"
+          ],
+          [
+            "$3,000 / mo",
+            "$149.70",
+            "$245.70",
+            "$311.50",
+            "Free",
+            "$0.00"
+          ],
+          [
+            "$5,000 / mo",
+            "$249.50",
+            "$303.50",
+            "$366.50",
+            "Free",
+            "$0.00"
+          ],
+          [
+            "$7,571 / mo (breakeven)",
+            "$377.79",
+            "$377.80",
+            "$437.20",
+            "Tie: Free / Pro",
+            "~$0.00"
+          ],
+          [
+            "$10,000 / mo",
+            "$499.00",
+            "$448.00",
+            "$504.00",
+            "Pro",
+            "$51.00/mo ($612/yr)"
+          ],
+          [
+            "$15,000 / mo",
+            "$748.50",
+            "$592.50",
+            "$641.50",
+            "Pro",
+            "$156.00/mo ($1,872/yr)"
+          ],
+          [
+            "$25,000 / mo",
+            "$1,247.50",
+            "$881.50",
+            "$916.50",
+            "Pro",
+            "$366.00/mo ($4,392/yr)"
+          ],
+          [
+            "$50,000 / mo (breakeven)",
+            "$2,495.00",
+            "$1,604.00",
+            "$1,604.00",
+            "Tie: Pro / Max",
+            "$891.00/mo ($10,692/yr)"
+          ],
+          [
+            "$60,000 / mo",
+            "$2,994.00",
+            "$1,893.00",
+            "$1,879.00",
+            "Max",
+            "$1,115.00/mo ($13,380/yr)"
+          ]
+        ]
+      },
+      "bullets": [
+        "*Fixed transaction fee note: Figures exclude the shared $0.30/transaction fee, which adds the same dollar total on Free, Pro, and Max for an identical number of charges (for example, 100 card charges per month adds $30.00 to every column).",
+        "Practical club translation: A small gym with 55 members paying $150/mo generates $8,250/mo in card revenue—already above the $7,571/mo Free-to-Pro breakeven line.",
+        "Pro covers most mid-size gyms: Between $7,572/mo and $49,999/mo in card processing, Pro beats both Free and Max on combined software plus percentage fee math.",
+        "Check ACH/debit and add-on rates: If a meaningful share of dues settles outside credit cards, exclude that portion before running the card-volume breakeven formula."
+      ]
+    },
+    {
+      "heading": "Gymdesk Payments Trade-Off: With vs Without Integrated Processing",
+      "paragraphs": [
+        "Unlike PushPress, Gymdesk does not bake its percentage card rate into the public tier matrix captured here. Instead, Gymdesk publishes two explicit software price schedules: a lower price when you use Gymdesk Payments and a higher price when you bring an external processor or pay outside Gymdesk Payments.",
+        "Across the first three tiers (Micro, Small, and Medium), opting out of Gymdesk Payments adds exactly $25/mo ($300/yr) to the software bill. On the Large tier, the surcharge widens to $40/mo ($480/yr). Expressed as a percentage markup over the discounted software fee, skipping Gymdesk Payments adds 33.3% on Micro, 25.0% on Small, 16.7% on Medium, and 20.0% on Large."
+      ],
+      "table": {
+        "headers": [
+          "Gymdesk Tier",
+          "With Gymdesk Payments",
+          "Without Gymdesk Payments",
+          "Monthly Difference",
+          "Annual Difference",
+          "Markup %"
+        ],
+        "rows": [
+          [
+            "Micro (<=50 members)",
+            "$75/mo ($900/yr)",
+            "$100/mo ($1,200/yr)",
+            "$25/mo",
+            "$300/yr",
+            "+33.3%"
+          ],
+          [
+            "Small (51–100 members)",
+            "$100/mo ($1,200/yr)",
+            "$125/mo ($1,500/yr)",
+            "$25/mo",
+            "$300/yr",
+            "+25.0%"
+          ],
+          [
+            "Medium (101–150 members)",
+            "$150/mo ($1,800/yr)",
+            "$175/mo ($2,100/yr)",
+            "$25/mo",
+            "$300/yr",
+            "+16.7%"
+          ],
+          [
+            "Large",
+            "$200/mo ($2,400/yr)",
+            "$240/mo ($2,880/yr)",
+            "$40/mo",
+            "$480/yr",
+            "+20.0%"
+          ]
+        ]
+      },
+      "bullets": [
+        "How to benchmark an outside processor on a $25/mo gap: Divide $25 by your monthly card volume. At $5,000/mo, an external merchant account must undercut Gymdesk Payments by at least 0.50% just to break even; at $10,000/mo, it must save at least 0.25%.",
+        "How to benchmark the $40/mo Large-tier gap: At $20,000/mo in card volume, an outside processor needs a 0.20% lower effective rate to recoup $40/mo; at $40,000/mo, it needs 0.10%.",
+        "Ask for written effective rates: Request total blended costs—including monthly statement fees, PCI compliance fees, chargeback fees, and ACH fees—from both Gymdesk Payments and your external processor before choosing."
+      ]
+    },
+    {
+      "heading": "Annual Discounts, Branded Apps, Open-Source Options & Buyer Checklist",
+      "paragraphs": [
+        "Before finalizing any contract, check annual prepay discounts and optional white-label app fees. On the verified rate cards, WellnessLiving Starter cuts 10% off its monthly rate ($69/mo down to $62.10/mo, saving $82.80/yr). Pike13 publishes dollar savings across all three listed tiers: $240/yr on Essential, $360/yr on Advanced, and $444/yr on its higher tier. For operators wanting a custom-branded mobile app, WellnessLiving places white-label apps inside BusinessPro ($349/mo), while fitDEGREE sells a Branded App add-on at +$150/mo above its base location fees.",
+        "Technical teams willing to manage hosting, backups, and security updates can also review PaceManakin's 14 active clean-SPDX open-source repositories (55,426 combined stars, 0 archived) cataloged at $0 software license fee—such as openGym (AGPL-3.0, 27,665 stars), Easy!Appointments (GPL-3.0, 4,566 stars), and Gymie (MIT, 526 stars). Remember that self-hosting eliminates license fees, not infrastructure, staff time, payment-processing, or PCI-DSS compliance obligations."
+      ],
+      "table": {
+        "headers": [
+          "Discount / Add-On Item",
+          "Monthly / Base Rate",
+          "Annual / Add-On Rate",
+          "Published Difference",
+          "Contract Check Before Signing"
+        ],
+        "rows": [
+          [
+            "WellnessLiving Starter",
+            "$69.00/mo ($828/yr)",
+            "$62.10/mo ($745.20/yr)",
+            "Saves $82.80/yr (10% off)",
+            "Confirm 1-staff limit before scaling coaches."
+          ],
+          [
+            "Pike13 Essential",
+            "$159.00/mo ($1,908/yr)",
+            "$139.00/mo ($1,668/yr)",
+            "Saves $240/yr",
+            "Confirm annual refund and early-exit terms."
+          ],
+          [
+            "Pike13 Advanced",
+            "$225.00/mo ($2,700/yr)",
+            "$195.00/mo ($2,340/yr)",
+            "Saves $360/yr",
+            "Confirm multi-location rules if expanding."
+          ],
+          [
+            "Pike13 Higher Tier",
+            "$286.00/mo ($3,432/yr)",
+            "$249.00/mo ($2,988/yr)",
+            "Saves $444/yr",
+            "Verify included features and member limits."
+          ],
+          [
+            "WellnessLiving BusinessPro",
+            "$199/mo (Business)",
+            "$349/mo (BusinessPro)",
+            "+$150/mo step-up",
+            "Includes white-label app; check app store fees."
+          ],
+          [
+            "fitDEGREE Branded App",
+            "$250/mo (1st site base)",
+            "+$150/mo add-on",
+            "$400/mo (1 site total)",
+            "Confirm if fee is per brand or per location."
+          ],
+          [
+            "fitDEGREE New-Studio Promo",
+            "$250/mo standard base",
+            "$150/mo first 12 months",
+            "Saves $100/mo ($1,200 yr 1)",
+            "Confirm eligibility and year-2 renewal rate."
+          ]
+        ]
+      },
+      "bullets": [
+        "Request an all-in processing sheet: Collect percentage rates, fixed per-transaction fees, chargeback fees, ACH fees, and monthly processor minimums in writing.",
+        "Confirm door-access and hardware costs: Separate software subscription fees from physical door-access controllers, turnstiles, card readers, and installation fees.",
+        "Document data-export rights: Confirm member records, waivers, and billing tokens can be exported cleanly if you switch platforms later.",
+        "Verify compliance scope directly: Software listings do not certify injury-liability coverage or PCI-DSS compliance; confirm processor tokenization and merchant responsibilities with your payment provider.",
+        "Note on quote-only vendors: 122 of 158 tools in PaceManakin do not list public pricing; always benchmark any custom quote against the verified bands above."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what monthly card volume does PushPress Pro ($159/mo) become cheaper than PushPress Free ($0/mo)?",
+      "a": "PushPress Pro becomes cheaper than Free above $7,571.43 per month in credit-card processing (commonly rounded to $7,571/mo, or about $90,857/yr). The math divides the $159 monthly fee by the 2.10% spread between 4.99% on Free and 2.89% on Pro. Because the $0.30 fixed per-transaction fee is identical on both plans, it cancels out at any equal transaction count."
+    },
+    {
+      "q": "When does PushPress Max ($229/mo) beat PushPress Pro ($159/mo)?",
+      "a": "PushPress Max beats Pro above $50,000 per month in credit-card processing ($600,000/yr). Pro charges $159/mo at 2.89% while Max charges $229/mo at 2.75%—a $70/mo software increase divided by a 0.14% processing spread equals exactly $50,000/mo."
+    },
+    {
+      "q": "How much extra does Gymdesk charge if you do not use Gymdesk Payments?",
+      "a": "Skipping Gymdesk Payments adds $25/mo ($300/yr) on Micro ($75 vs $100), Small ($100 vs $125), and Medium ($150 vs $175), and $40/mo ($480/yr) on Large ($200 vs $240). To save money with an external processor, its effective rate must undercut Gymdesk Payments by more than that monthly dollar surcharge."
+    },
+    {
+      "q": "Which gym management software vendor is cheapest for a 5-location operator?",
+      "a": "Among the two vendors publishing explicit multi-location formulas, GymMaster Advanced (up to 400 members per site at $129/mo each) totals $645/mo ($7,740/yr) for 5 sites—lower than fitDEGREE Standard ($250 + 4 × $150 = $850/mo, or $10,200/yr). However, if each location exceeds 400 members and moves to GymMaster Professional ($209/mo per site = $1,045/mo), fitDEGREE Standard becomes cheaper by $195/mo."
+    },
+    {
+      "q": "Do RhinoFit, WellnessLiving, Pike13, and Gymdesk publish multi-location formulas on their public rate cards?",
+      "a": "No explicit extra-location discount formula appears in the verified 2026 rate-card entries for those vendors (or for PushPress). Operators planning 2 to 5 sites should obtain written multi-site quotes and avoid assuming a flat single-site tier covers multiple physical addresses."
+    },
+    {
+      "q": "Which verified 2026 gym platforms offer a white-label or branded mobile app tier?",
+      "a": "Two of the seven core vendors publish explicit branded-app pricing in our verified dataset: WellnessLiving BusinessPro lists a white-label app at $349/mo ($150/mo above the $199/mo Business tier), and fitDEGREE offers a Branded App add-on at +$150/mo on top of its location fees. Confirm app-store developer fees and per-location applicability directly."
+    },
+    {
+      "q": "Are open-source gym management repos completely free to operate?",
+      "a": "While all 14 clean-SPDX open-source repositories cataloged by PaceManakin carry a $0 software license fee (with 55,426 combined stars and 0 archived), self-hosting still requires server hosting, backups, maintenance time, and direct payment-processing fees. Always confirm license obligations—especially copyleft licenses such as AGPL-3.0 and GPL-3.0—and your PCI-DSS scope before deploying."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Gymdesk Official Pricing",
+      "url": "https://gymdesk.com/pricing"
+    },
+    {
+      "label": "PushPress Official Pricing",
+      "url": "https://www.pushpress.com/pricing"
+    },
+    {
+      "label": "GymMaster Official Pricing",
+      "url": "https://www.gymmaster.com/pricing/"
+    },
+    {
+      "label": "RhinoFit Official Pricing",
+      "url": "https://rhinofit.ca/pricing/"
+    },
+    {
+      "label": "WellnessLiving Official Pricing",
+      "url": "https://www.wellnessliving.com/pricing/"
+    },
+    {
+      "label": "Pike13 Official Pricing",
+      "url": "https://www.pike13.com/pricing"
+    },
+    {
+      "label": "fitDEGREE Official Pricing",
+      "url": "https://fitdegree.com/pricing/"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pace-manakin-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "dev": {
+      "name": "pace-manakin-dir-dev",
+      "routes": [
+        {
+          "pattern": "pacemanakin-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "e2a87b9571ba9557e17c2f3a130fd113"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "pace-manakin-dir-db-dev",
+          "database_id": "4489a598-2dec-4f84-ab3e-2ee816577b9b"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "pace-manakin-dir",
+      "routes": [
+        {
+          "pattern": "pacemanakin.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": [
+          "17 22 * * *"
+        ]
+      },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "e2a87b9571ba9557e17c2f3a130fd113"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "pace-manakin-dir-db",
+          "database_id": "6be3489d-7e97-4566-994e-38da6941449e"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}
