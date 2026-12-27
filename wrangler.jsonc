@@ -47,6 +47,10 @@
         {
           "pattern": "pacemanakin.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "pacemanakin-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
